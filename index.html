@@ -1,0 +1,2497 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laocar</title>
+    <link rel="stylesheet" href="/css/swiper-bundle.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        corePlugins: { container: false },
+        safelist: [
+          "inset-[86px_4px_auto]",
+          "max-[1024px]:min-h-[74px]",
+          "max-[1024px]:pb-2",
+          "translate-y-[10px]",
+          "-translate-y-[10px]",
+          "-rotate-45",
+        ],
+        theme: {
+          extend: {
+            fontFamily: {
+              manrope: ["Manrope", "sans-serif"],
+              super: ["TT Supermolot Neue", "sans-serif"],
+            },
+            colors: {
+              bg: "#111111",
+              panel: "#27282a",
+              panel2: "#181818",
+              accent: "#9543ff",
+              accentDark: "#7d34d9",
+              muted: "#bebebf",
+              textmain: "#f4f4f5",
+              violet: "#4d2e76",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="font-manrope bg-bg text-textmain">
+    <header
+      class="header sticky top-0 z-[1000] py-3 bg-bg border-t border-white/15 max-[1024px]:static"
+      id="top"
+    >
+      <div
+        class="container max-[1024px]:pt-[10px] max-[1024px]:px-0 max-[1024px]:pb-0"
+      >
+        <div
+          data-header-top
+          class="header__top min-h-[66px] grid [grid-template-columns:auto_1fr_auto_auto] items-center gap-[18px] max-[1024px]:min-h-[56px] max-[1024px]:[grid-template-columns:44px_1fr] max-[1024px]:gap-y-[10px] max-[1024px]:gap-x-0 max-[1024px]:px-[14px] max-[1024px]:pb-3 max-[1024px]:border-b max-[1024px]:border-white/16"
+        >
+          <button
+            data-menu-toggle
+            class="header__toggle hidden max-[1024px]:inline-flex max-[1024px]:flex-col max-[1024px]:justify-center max-[1024px]:gap-[5px] max-[1024px]:w-11 max-[1024px]:h-11 max-[1024px]:border-0 max-[1024px]:bg-transparent max-[1024px]:p-[6px] max-[1024px]:cursor-pointer [&>span]:max-[1024px]:w-8 [&>span]:max-[1024px]:h-1 [&>span]:max-[1024px]:rounded [&>span]:max-[1024px]:bg-white [&>span]:max-[1024px]:block [&>span]:max-[1024px]:transition-all [&>span]:max-[1024px]:duration-200 [&>span]:max-[1024px]:ease-in-out"
+            type="button"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span
+              class="block w-8 h-1 rounded bg-white transition-all duration-200 ease-in-out"
+            ></span
+            ><span
+              class="block w-8 h-1 rounded bg-white transition-all duration-200 ease-in-out"
+            ></span
+            ><span
+              class="block w-8 h-1 rounded bg-white transition-all duration-200 ease-in-out"
+            ></span>
+          </button>
+
+          <a
+            class="brand inline-flex items-center gap-5 no-underline max-[1024px]:justify-self-end max-[1024px]:col-start-2 max-[1024px]:row-start-1"
+            href="#top"
+            aria-label="Wagen"
+          >
+            <img
+              class="brand__logo w-[130px] h-auto block max-[1024px]:w-[100px]"
+              src="/img/laotreyd-logo.webp"
+              alt="Wagen logo"
+              width="156"
+              height="64"
+            />
+            <span
+              class="brand__partner inline-flex flex-col gap-1 items-center max-[1200px]:hidden max-[1024px]:hidden"
+            >
+              <span
+                class="brand__partner-title text-[14px] text-[#c9c9c9] leading-[1.1]"
+                >Официальный представитель</span
+              >
+              <img
+                class="brand__partner-mark w-[100px] h-auto block"
+                src="/img/laocar.webp"
+                alt="Exleasingcar.com"
+              />
+            </span>
+          </a>
+
+          <div
+            class="header__contacts flex items-center justify-center gap-[clamp(22px,2.2vw,56px)] max-[1024px]:col-start-2 max-[1024px]:row-start-2 max-[1024px]:justify-self-end max-[1024px]:self-center max-[1024px]:gap-0 max-[1024px]:pl-3 [&_a]:text-textmain [&_a]:no-underline [&_a]:text-[clamp(18px,1.15vw,24px)] [&_a]:leading-none [&_a]:font-normal [&_a]:whitespace-nowrap [&_span]:text-textmain [&_span]:text-[clamp(18px,1.15vw,24px)] [&_span]:leading-none [&_span]:font-normal [&_span]:max-w-[440px] [&_span]:whitespace-normal [&_span]:leading-[1.2] [&_span]:text-right max-[1200px]:[&_a]:text-[18px] max-[1200px]:[&_span]:text-[18px] max-[1024px]:[&_a]:hidden max-[1024px]:[&_span]:hidden max-[1024px]:[&_a:last-child]:block max-[1024px]:[&_a]:text-[14px] max-[1024px]:[&_a]:leading-[1.1]"
+          >
+            <span>г. Минск, ул. Интернациональная, 38, офис 222</span>
+            <a href="tel:+375333337744">+375 (33) 333-77-44</a>
+            <a href="tel:+375333337744">+375 (33) 333-77-44</a>
+          </div>
+
+          <ul
+            class="header__social flex m-0 p-0 list-none gap-[5px] max-[1024px]:col-start-1 max-[1024px]:row-start-2 max-[1024px]:gap-1 [&_a]:w-[54px] [&_a]:h-[54px] [&_a]:rounded-lg [&_a]:grid [&_a]:place-items-center [&_a]:bg-violet [&_a]:text-white max-[1200px]:[&_a]:w-[53px] max-[1200px]:[&_a]:h-[53px] max-[1024px]:[&_a]:w-10 max-[1024px]:[&_a]:h-10 max-[1024px]:[&_a]:rounded-[14px] [&_svg]:w-[33px] [&_svg]:h-[33px] [&_svg]:fill-current max-[1200px]:[&_svg]:w-[26px] max-[1200px]:[&_svg]:h-[26px] max-[1024px]:[&_svg]:w-[22px] max-[1024px]:[&_svg]:h-[22px]"
+            aria-label="Социальные сети"
+          >
+            <li>
+              <a href="#" aria-label="Viber">
+                <svg viewBox="0 0 512 512" aria-hidden="true">
+                  <path
+                    d="M444 49.9C431.3 38.2 379.9.9 265.3.4c0 0-135.1-8.1-200.9 52.3C27.8 89.3 14.9 143 13.5 209.5c-1.4 66.5-3.1 191.1 117 224.9h.1l-.1 51.6s-.8 20.9 13 25.1c16.6 5.2 26.4-10.7 42.3-27.8 8.7-9.4 20.7-23.2 29.8-33.7 82.2 6.9 145.3-8.9 152.5-11.2 16.6-5.4 110.5-17.4 125.7-142 15.8-128.6-7.6-209.8-49.8-246.5zM457.9 287c-12.9 104-89 110.6-103 115.1-6 1.9-61.5 15.7-131.2 11.2 0 0-52 62.7-68.2 79-5.3 5.3-11.1 4.8-11-5.7 0-6.9.4-85.7.4-85.7-.1 0-.1 0 0 0-101.8-28.2-95.8-134.3-94.7-189.8 1.1-55.5 11.6-101 42.6-131.6 55.7-50.5 170.4-43 170.4-43 96.9.4 143.3 29.6 154.1 39.4 35.7 30.6 53.9 103.8 40.6 211.1zm-139-80.8c.4 8.6-12.5 9.2-12.9.6-1.1-22-11.4-32.7-32.6-33.9-8.6-.5-7.8-13.4.7-12.9 27.9 1.5 43.4 17.5 44.8 46.2zm20.3 11.3c1-42.4-25.5-75.6-75.8-79.3-8.5-.6-7.6-13.5.9-12.9 58 4.2 88.9 44.1 87.8 92.5-.1 8.6-13.1 8.2-12.9-.3zm47 13.4c.1 8.6-12.9 8.7-12.9.1-.6-81.5-54.9-125.9-120.8-126.4-8.5-.1-8.5-12.9 0-12.9 73.7.5 133 51.4 133.7 139.2zM374.9 329v.2c-10.8 19-31 40-51.8 33.3l-.2-.3c-21.1-5.9-70.8-31.5-102.2-56.5-16.2-12.8-31-27.9-42.4-42.4-10.3-12.9-20.7-28.2-30.8-46.6-21.3-38.5-26-55.7-26-55.7-6.7-20.8 14.2-41 33.3-51.8h.2c9.2-4.8 18-3.2 23.9 3.9 0 0 12.4 14.8 17.7 22.1 5 6.8 11.7 17.7 15.2 23.8 6.1 10.9 2.3 22-3.7 26.6l-12 9.6c-6.1 4.9-5.3 14-5.3 14s17.8 67.3 84.3 84.3c0 0 9.1.8 14-5.3l9.6-12c4.6-6 15.7-9.8 26.6-3.7 14.7 8.3 33.4 21.2 45.8 32.9 7 5.7 8.6 14.4 3.8 23.6z"
+                  ></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://api.whatsapp.com/message/WWLWPOUFFCXTF1?autoload=1&app_absent=0"
+                aria-label="WhatsApp"
+              >
+                <svg viewBox="0 0 448 512" aria-hidden="true">
+                  <path
+                    d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"
+                  ></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://t.me/+375333337744" aria-label="Telegram">
+                <svg viewBox="0 0 448 512" aria-hidden="true">
+                  <path
+                    d="M446.7 98.6l-67.6 318.8c-5.1 22.5-18.4 28.1-37.3 17.5l-103-75.9-49.7 47.8c-5.5 5.5-10.1 10.1-20.7 10.1l7.4-104.9 190.9-172.5c8.3-7.4-1.8-11.5-12.9-4.1L117.8 284 16.2 252.2c-22.1-6.9-22.5-22.1 4.6-32.7L418.2 66.4c18.4-6.9 34.5 4.1 28.5 32.2z"
+                  ></path>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <nav
+          class="header__menu mt-[14px] bg-panel rounded-[10px] px-6 max-[1024px]:hidden [&>ul]:m-0 [&>ul]:p-0 [&>ul]:list-none [&>ul]:py-[15px] [&>ul]:flex [&>ul]:items-center [&>ul]:justify-center [&>ul]:gap-[clamp(18px,2vw,48px)] [&_a]:text-white [&_a]:no-underline [&_a]:text-[clamp(16px,1.05vw,20px)] [&_a]:font-medium [&_a]:leading-[1.1]"
+          aria-label="Основная навигация"
+        >
+          <ul>
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#cars">Пригнанные автомобили</a></li>
+            <li><a href="#price">Стоимость</a></li>
+            <li><a href="#calculator">Калькулятор</a></li>
+            <li><a href="#about">О компании</a></li>
+            <li><a href="#faq">Вопрос/Ответ</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav
+        data-mobile-menu
+        class="mobile-menu hidden fixed inset-[94px_4px_auto] bg-panel rounded-[18px] pt-3 pb-[18px] z-[999] [&>ul]:list-none [&>ul]:m-0 [&>ul]:p-0 [&>ul]:flex [&>ul]:flex-col [&_a]:block [&_a]:px-7 [&_a]:py-[15px] [&_a]:text-white [&_a]:no-underline [&_a]:text-[22px] [&_a]:leading-[1.2]"
+        id="mobile-menu"
+        aria-label="Мобильная навигация"
+      >
+        <ul>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#cars">Пригнанные автомобили</a></li>
+          <li><a href="#price">Стоимость</a></li>
+          <li><a href="#calculator">Калькулятор</a></li>
+          <li><a href="#about">О компании</a></li>
+          <li><a href="#faq">Вопрос/Ответ</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="page-main min-h-screen">
+      <section
+        class="hero min-h-[80vh] bg-[url(/img/banner-1-c1e9e13de5.jpg)] bg-center bg-no-repeat bg-cover max-[767px]:!min-h-[50vh] max-[767px]:m-0 max-[767px]:pr-5 max-[767px]:pb-[30px]"
+        id="hero"
+      >
+        <div
+          class="container pt-[34px] pb-0 max-[767px]:pt-5 max-[767px]:pl-5 max-[767px]:pr-0"
+        >
+          <div
+            class="hero__content w-[47%] min-[768px]:max-[1024px]:w-[90%] max-[767px]:w-full"
+          >
+            <h1
+              class="hero__title m-0 font-super text-[#f9f9f9] uppercase text-[45px] font-medium leading-[1.12] max-[767px]:text-[30px] max-[767px]:leading-[1.16] [&_span]:text-accent"
+            >
+              Авто из Европы<br />
+              с оригинальным пробегом за<br />
+              <span>3-4 недели</span> под ключ
+            </h1>
+            <p
+              class="hero__lead m-0 p-0 text-left font-manrope text-[20px] font-normal leading-[26px] text-muted max-[767px]:text-[18px]"
+            >
+              Найдем ухоженный автомобиль в Вашем бюджете, проверим и пригоним в
+              Беларусь. Поможем с оформлением в ГАИ
+            </p>
+            <button
+              class="hero__button my-[35px] mb-[50px] border-0 rounded-lg bg-accent text-[#f9f9f9] font-manrope text-[18px] font-medium leading-[1.2] px-6 py-[14px] cursor-pointer transition-colors duration-300 hover:bg-bg focus-visible:bg-bg max-[767px]:w-full max-[767px]:max-w-full max-[767px]:m-0 max-[767px]:mb-[10px] max-[767px]:px-[23px] max-[767px]:py-[13px] rounded-[10px] text-white duration-700 hover:bg-accentDark"
+              data-open-lead-modal
+              type="button"
+            >
+              Оставить заявку на подбор
+            </button>
+
+            <div
+              class="hero__trust w-[75%] flex flex-col gap-y-3 gap-x-[15px] rounded-lg pt-5 pb-[17px] pl-[30px] pr-[17px] bg-panel max-[767px]:w-full max-[767px]:gap-[10px] max-[767px]:p-[15px]"
+            >
+              <div
+                class="hero__trust-item w-[79%] flex items-center gap-[15px] max-[767px]:w-full max-[767px]:gap-[10px] [&_svg]:w-12 [&_svg]:h-12 [&_svg]:shrink-0 [&_p]:m-0 [&_p]:text-left [&_p]:font-manrope [&_p]:text-[20px] [&_p]:font-semibold [&_p]:text-white [&_p]:flex [&_p]:items-center [&_p]:gap-2 max-[767px]:[&_p]:text-[15px]"
+              >
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <rect width="48" height="48" rx="4" fill="#4D2E76"></rect>
+                  <path
+                    d="M36 24C36 31.364 33.3133 37.3333 30 37.3333M30 10.6666C32.46 10.6666 34.5747 13.9573 35.5013 18.6666M12 24C12 16.636 14.6867 10.6666 18 10.6666C21.3133 10.6666 24 16.636 24 24C24 31.364 21.3133 37.3333 18 37.3333C15.54 37.3333 13.4253 34.0426 12.4987 29.3333"
+                    stroke="white"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  ></path>
+                  <path
+                    d="M18 37.3333C21.3133 37.3333 24 31.364 24 24C24 16.636 21.3133 10.6666 18 10.6666"
+                    stroke="white"
+                    stroke-width="1.5"
+                  ></path>
+                  <path
+                    d="M18 10.6666H30M18 37.3333H30M20 24C20 28.4186 19.104 32 18 32C16.896 32 16 28.4186 16 24C16 19.5813 16.896 16 18 16C19.104 16 20 19.5813 20 24Z"
+                    stroke="white"
+                    stroke-width="1.5"
+                  ></path>
+                  <path
+                    d="M19.9974 24H18.6641"
+                    stroke="white"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  ></path>
+                </svg>
+                <p>
+                  Техническая гарантия
+                  <img
+                    src="/img/ep-info-filled-fed8015ae1.png"
+                    alt=""
+                    width="20"
+                    height="20"
+                  />
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services mt-[60px] max-[767px]:mt-[30px]" id="services">
+        <div class="container">
+          <h2
+            class="services__title c-heading m-0 text-[#f9f9f9] uppercase font-super text-[40px] font-medium leading-[1.25] max-[767px]:text-[30px] max-[767px]:leading-[1.2] max-[767px]:px-5 tracking-[0]"
+          >
+            <span class="services__dot c-dot text-accent">•</span>
+            Комплекс услуг
+            <span class="services__accent c-accent text-accent"
+              >по покупке авто</span
+            >
+            из Европы и Южной Кореи
+          </h2>
+
+          <div
+            class="services__grid mt-6 grid grid-cols-3 gap-[18px] min-[768px]:max-[1024px]:grid-cols-2 max-[767px]:mt-5 max-[767px]:grid-cols-1 max-[767px]:gap-[18px] max-[767px]:px-5"
+          >
+            <article
+              class="service-card service-card--1 group min-h-[424px] max-[767px]:min-h-[220px] rounded-2xl bg-[#1c1c1cd1] relative z-[1] overflow-visible"
+            >
+              <span
+                aria-hidden="true"
+                class="pointer-events-none absolute -inset-1 -z-[1] rounded-[18px] bg-[#6a35ad] opacity-0 transition duration-300 group-hover:opacity-100 group-hover:rotate-[3deg] group-hover:scale-[1.005]"
+              ></span>
+              <div
+                class="service-card__inner min-h-full max-[767px]:min-h-[220px] flex flex-col justify-between rounded-2xl overflow-hidden p-5 bg-center bg-no-repeat bg-cover"
+                style="
+                  background-image: url(&quot;/img/0101-b7e27c9a8d.png&quot;);
+                "
+              >
+                <p
+                  class="service-card__num m-0 font-manrope text-2xl font-black text-[#f9f9f9]"
+                >
+                  01
+                </p>
+                <div
+                  class="service-card__content flex flex-col gap-[10px] [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:text-2xl [&>h3]:font-semibold [&>h3]:leading-7 [&>h3]:text-white [&>p]:m-0 [&>p]:font-manrope [&>p]:text-base [&>p]:font-medium [&>p]:leading-5 [&>p]:text-muted max-[767px]:[&>h3]:text-2xl max-[767px]:[&>h3]:leading-[1.15] max-[767px]:[&>p]:text-[15px]"
+                >
+                  <h3>Индивидуальный подбор авто под ваши задачи</h3>
+                  <p>
+                    Ищем автомобили по вашим пожеланиям и бюджету. Проверяем по
+                    страховым базам и сервисной истории
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="service-card service-card--2 group min-h-[424px] max-[767px]:min-h-[220px] rounded-2xl bg-[#1c1c1cd1] relative z-[1] overflow-visible"
+            >
+              <span
+                aria-hidden="true"
+                class="pointer-events-none absolute -inset-1 -z-[1] rounded-[18px] bg-[#6a35ad] opacity-0 transition duration-300 group-hover:opacity-100 group-hover:rotate-[3deg] group-hover:scale-[1.005]"
+              ></span>
+              <div
+                class="service-card__inner min-h-full max-[767px]:min-h-[220px] flex flex-col justify-between rounded-2xl overflow-hidden p-5 bg-center bg-no-repeat bg-cover"
+                style="
+                  background-image: url(&quot;/img/02-0687ef82e4.png&quot;);
+                "
+              >
+                <p
+                  class="service-card__num m-0 font-manrope text-2xl font-black text-[#f9f9f9]"
+                >
+                  02
+                </p>
+                <div
+                  class="service-card__content flex flex-col gap-[10px] [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:text-2xl [&>h3]:font-semibold [&>h3]:leading-7 [&>h3]:text-white [&>p]:m-0 [&>p]:font-manrope [&>p]:text-base [&>p]:font-medium [&>p]:leading-5 [&>p]:text-muted max-[767px]:[&>h3]:text-2xl max-[767px]:[&>h3]:leading-[1.15] max-[767px]:[&>p]:text-[15px]"
+                >
+                  <h3>Покупка с любых доступных площадок</h3>
+                  <p>
+                    Выкупаем авто с аукционов, дилерских центров, автохаусов и
+                    онлайн-платформ
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="service-card service-card--3 group min-h-[424px] max-[767px]:min-h-[220px] rounded-2xl bg-[#1c1c1cd1] relative z-[1] overflow-visible"
+            >
+              <span
+                aria-hidden="true"
+                class="pointer-events-none absolute -inset-1 -z-[1] rounded-[18px] bg-[#6a35ad] opacity-0 transition duration-300 group-hover:opacity-100 group-hover:rotate-[3deg] group-hover:scale-[1.005]"
+              ></span>
+              <div
+                class="service-card__inner min-h-full max-[767px]:min-h-[220px] flex flex-col justify-between rounded-2xl overflow-hidden p-5 bg-center bg-no-repeat bg-cover"
+                style="
+                  background-image: url(&quot;/img/03-1836897844.png&quot;);
+                "
+              >
+                <p
+                  class="service-card__num m-0 font-manrope text-2xl font-black text-[#f9f9f9]"
+                >
+                  03
+                </p>
+                <div
+                  class="service-card__content flex flex-col gap-[10px] [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:text-2xl [&>h3]:font-semibold [&>h3]:leading-7 [&>h3]:text-white [&>p]:m-0 [&>p]:font-manrope [&>p]:text-base [&>p]:font-medium [&>p]:leading-5 [&>p]:text-muted max-[767px]:[&>h3]:text-2xl max-[767px]:[&>h3]:leading-[1.15] max-[767px]:[&>p]:text-[15px]"
+                >
+                  <h3>Бережная доставка авто в Беларусь</h3>
+                  <p>Организуем быструю и безопасную транспортировку</p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="service-card service-card--4 group min-h-[424px] max-[767px]:min-h-[220px] rounded-2xl bg-[#1c1c1cd1] relative z-[1] overflow-visible"
+            >
+              <span
+                aria-hidden="true"
+                class="pointer-events-none absolute -inset-1 -z-[1] rounded-[18px] bg-[#6a35ad] opacity-0 transition duration-300 group-hover:opacity-100 group-hover:rotate-[3deg] group-hover:scale-[1.005]"
+              ></span>
+              <div
+                class="service-card__inner min-h-full max-[767px]:min-h-[220px] flex flex-col justify-between rounded-2xl overflow-hidden p-5 bg-center bg-no-repeat bg-cover"
+                style="
+                  background-image: url(&quot;/img/04-c6791890f8.png&quot;);
+                "
+              >
+                <p
+                  class="service-card__num m-0 font-manrope text-2xl font-black text-[#f9f9f9]"
+                >
+                  04
+                </p>
+                <div
+                  class="service-card__content flex flex-col gap-[10px] [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:text-2xl [&>h3]:font-semibold [&>h3]:leading-7 [&>h3]:text-white [&>p]:m-0 [&>p]:font-manrope [&>p]:text-base [&>p]:font-medium [&>p]:leading-5 [&>p]:text-muted max-[767px]:[&>h3]:text-2xl max-[767px]:[&>h3]:leading-[1.15] max-[767px]:[&>p]:text-[15px]"
+                >
+                  <h3>Работаем с клиентами из стран ЕАЭС</h3>
+                  <p>
+                    Оказываем услуги для клиентов из Беларуси, России,
+                    Казахстана и др.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="service-card service-card--5 group min-h-[424px] max-[767px]:min-h-[220px] rounded-2xl bg-[#1c1c1cd1] relative z-[1] overflow-visible col-span-2 min-[768px]:max-[1024px]:col-span-2 max-[767px]:col-span-1"
+            >
+              <span
+                aria-hidden="true"
+                class="pointer-events-none absolute -inset-1 -z-[1] rounded-[18px] bg-[#6a35ad] opacity-0 transition duration-300 group-hover:opacity-100 group-hover:rotate-[3deg] group-hover:scale-[1.005]"
+              ></span>
+              <div
+                class="service-card__inner min-h-full max-[767px]:min-h-[220px] flex flex-col justify-between rounded-2xl overflow-hidden p-5 bg-center bg-no-repeat bg-cover"
+                style="
+                  background-image: url(&quot;/img/05-6da660c11b.png&quot;);
+                "
+              >
+                <p
+                  class="service-card__num m-0 font-manrope text-2xl font-black text-[#f9f9f9]"
+                >
+                  05
+                </p>
+                <div
+                  class="service-card__content flex flex-col gap-[10px] [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:text-2xl [&>h3]:font-semibold [&>h3]:leading-7 [&>h3]:text-white [&>p]:m-0 [&>p]:font-manrope [&>p]:text-base [&>p]:font-medium [&>p]:leading-5 [&>p]:text-muted max-[767px]:[&>h3]:text-2xl max-[767px]:[&>h3]:leading-[1.15] max-[767px]:[&>p]:text-[15px]"
+                >
+                  <h3>Услуги "под ключ" - от поиска до оформления</h3>
+                  <p>
+                    Берем на себя весь процесс - сопровождаем от покупки до
+                    оформления в МРЭО
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cars mt-[50px] max-[767px]:mt-10" id="cars">
+        <div class="container">
+          <div
+            class="cars__head flex items-center justify-between gap-4 mb-5 max-[1300px]:flex-col max-[1300px]:items-start"
+          >
+            <h2
+              class="cars__title c-heading m-0 text-[#f9f9f9] uppercase font-super text-[40px] font-medium leading-[1.2] max-[767px]:text-[30px] max-[767px]:leading-[1.2] [&_span]:text-accent tracking-[0]"
+            >
+              <span>• Последние</span>
+              пригнанные автомобили
+            </h2>
+            <button
+              class="cars__cta border-0 rounded-lg bg-accent text-[#f9f9f9] font-manrope text-[18px] font-medium px-[23px] py-[13px] whitespace-nowrap cursor-pointer max-[767px]:w-full"
+              data-open-lead-modal
+              type="button"
+            >
+              Оставить заявку на подбор
+            </button>
+          </div>
+
+          <div
+            class="swiper cars-swiper relative p-5 max-[767px]:py-[10px] max-[767px]:px-0 [&_.swiper-wrapper]:items-stretch [&_.swiper-slide]:h-auto [&_.swiper-slide]:flex [&_.swiper-pagination]:relative [&_.swiper-pagination]:mt-[30px] [&_.swiper-pagination-bullet]:bg-white/40 [&_.swiper-pagination-bullet]:opacity-100 [&_.swiper-pagination-bullet-active]:!bg-accent max-[767px]:[&_.swiper-pagination]:mt-5"
+          >
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <article
+                  class="car-card bg-panel2 rounded-2xl p-[15px] max-[767px]:p-0 max-w-[620px] mx-auto flex flex-col h-full box-border gap-5"
+                >
+                  <div
+                    class="car-card__image w-full max-w-[600px] aspect-[16/9] overflow-hidden rounded-lg [&>img]:w-full [&>img]:h-full [&>img]:object-cover"
+                  >
+                    <img
+                      src="/img/laocar-car-1.webp"
+                      alt="Rolls-Royce Cullinan Black Badge"
+                    />
+                  </div>
+                  <div
+                    class="car-card__body bg-panel rounded-2xl p-[15px] flex flex-col flex-1 gap-5 max-[767px]:gap-[10px] [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:font-semibold [&>h3]:text-2xl [&>h3]:leading-[1.1] [&>h3]:text-white max-[767px]:[&>h3]:text-[22px]"
+                  >
+                    <h3>Rolls-Royce Cullinan Black Badge</h3>
+                    <p
+                      class="car-card__price m-0 font-manrope text-2xl text-white"
+                    >
+                      1350 $ / сутки
+                    </p>
+
+                    <div
+                      class="car-card__specs flex justify-between items-end mt-auto text-muted max-[768px]:flex-col max-[768px]:items-start max-[768px]:gap-[10px] [&>div]:min-h-[78px] [&_p]:m-0 [&_p]:mb-[5px] [&_p]:font-manrope [&_p]:text-base [&_p]:leading-[1.2] [&_p]:text-muted [&_p]:font-normal [&_p:last-child]:mb-0"
+                    >
+                      <div>
+                        <p>Категория: Премиум SUV</p>
+                      </div>
+                      <a
+                        class="car-card__btn font-normal bg-transparent border border-muted rounded-lg py-[13px] px-9 font-manrope text-base text-white cursor-pointer transition duration-300 hover:bg-[#3f3f3f66] max-[768px]:w-full"
+                        href="https://laocar.by/car/255-rolls-royce-cullinan-black-badge.html"
+                        target="_blank"
+                        rel="noopener"
+                        >Подробнее</a
+                      >
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="swiper-slide">
+                <article
+                  class="car-card bg-panel2 rounded-2xl p-[15px] max-[767px]:p-0 max-w-[620px] mx-auto flex flex-col h-full box-border gap-5"
+                >
+                  <div
+                    class="car-card__image w-full max-w-[600px] aspect-[16/9] overflow-hidden rounded-lg [&>img]:w-full [&>img]:h-full [&>img]:object-cover"
+                  >
+                    <img src="/img/laocar-car-2.webp" alt="Lamborghini Urus" />
+                  </div>
+                  <div
+                    class="car-card__body bg-panel rounded-2xl p-[15px] flex flex-col flex-1 gap-5 max-[767px]:gap-[10px] [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:font-semibold [&>h3]:text-2xl [&>h3]:leading-[1.1] [&>h3]:text-white max-[767px]:[&>h3]:text-[22px]"
+                  >
+                    <h3>Lamborghini Urus</h3>
+                    <p
+                      class="car-card__price m-0 font-manrope text-2xl text-white"
+                    >
+                      890 $ / сутки
+                    </p>
+
+                    <div
+                      class="car-card__specs flex justify-between items-end mt-auto text-muted max-[768px]:flex-col max-[768px]:items-start max-[768px]:gap-[10px] [&>div]:min-h-[78px] [&_p]:m-0 [&_p]:mb-[5px] [&_p]:font-manrope [&_p]:text-base [&_p]:leading-[1.2] [&_p]:text-muted [&_p]:font-normal [&_p:last-child]:mb-0"
+                    >
+                      <div>
+                        <p>Категория: Спорт / SUV</p>
+                      </div>
+                      <a
+                        class="car-card__btn font-normal bg-transparent border border-muted rounded-lg py-[13px] px-9 font-manrope text-base text-white cursor-pointer transition duration-300 hover:bg-[#3f3f3f66] max-[768px]:w-full"
+                        href="https://laocar.by/car/240-lamborghini-urus.html"
+                        target="_blank"
+                        rel="noopener"
+                        >Подробнее</a
+                      >
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="swiper-slide">
+                <article
+                  class="car-card bg-panel2 rounded-2xl p-[15px] max-[767px]:p-0 max-w-[620px] mx-auto flex flex-col h-full box-border gap-5"
+                >
+                  <div
+                    class="car-card__image w-full max-w-[600px] aspect-[16/9] overflow-hidden rounded-lg [&>img]:w-full [&>img]:h-full [&>img]:object-cover"
+                  >
+                    <img
+                      src="/img/laocar-car-3.webp"
+                      alt="Mercedes G-class 63 AMG"
+                    />
+                  </div>
+                  <div
+                    class="car-card__body bg-panel rounded-2xl p-[15px] flex flex-col flex-1 gap-5 max-[767px]:gap-[10px] [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:font-semibold [&>h3]:text-2xl [&>h3]:leading-[1.1] [&>h3]:text-white max-[767px]:[&>h3]:text-[22px]"
+                  >
+                    <h3>Mercedes G-class 63 AMG</h3>
+                    <p
+                      class="car-card__price m-0 font-manrope text-2xl text-white"
+                    >
+                      850 $ / сутки
+                    </p>
+
+                    <div
+                      class="car-card__specs flex justify-between items-end mt-auto text-muted max-[768px]:flex-col max-[768px]:items-start max-[768px]:gap-[10px] [&>div]:min-h-[78px] [&_p]:m-0 [&_p]:mb-[5px] [&_p]:font-manrope [&_p]:text-base [&_p]:leading-[1.2] [&_p]:text-muted [&_p]:font-normal [&_p:last-child]:mb-0"
+                    >
+                      <div>
+                        <p>Категория: Премиум SUV</p>
+                      </div>
+                      <a
+                        class="car-card__btn font-normal bg-transparent border border-muted rounded-lg py-[13px] px-9 font-manrope text-base text-white cursor-pointer transition duration-300 hover:bg-[#3f3f3f66] max-[768px]:w-full"
+                        href="https://laocar.by/car/16-mercedes-g-class-63-amg.html"
+                        target="_blank"
+                        rel="noopener"
+                        >Подробнее</a
+                      >
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="swiper-slide">
+                <article
+                  class="car-card bg-panel2 rounded-2xl p-[15px] max-[767px]:p-0 max-w-[620px] mx-auto flex flex-col h-full box-border gap-5"
+                >
+                  <div
+                    class="car-card__image w-full max-w-[600px] aspect-[16/9] overflow-hidden rounded-lg [&>img]:w-full [&>img]:h-full [&>img]:object-cover"
+                  >
+                    <img
+                      src="/img/laocar-car-4.webp"
+                      alt="Mercedеs G-class 63 AMG"
+                    />
+                  </div>
+                  <div
+                    class="car-card__body bg-panel rounded-2xl p-[15px] flex flex-col flex-1 gap-5 max-[767px]:gap-[10px] [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:font-semibold [&>h3]:text-2xl [&>h3]:leading-[1.1] [&>h3]:text-white max-[767px]:[&>h3]:text-[22px]"
+                  >
+                    <h3>Mercedеs G-class 63 AMG</h3>
+                    <p
+                      class="car-card__price m-0 font-manrope text-2xl text-white"
+                    >
+                      760 $ / сутки
+                    </p>
+
+                    <div
+                      class="car-card__specs flex justify-between items-end mt-auto text-muted max-[768px]:flex-col max-[768px]:items-start max-[768px]:gap-[10px] [&>div]:min-h-[78px] [&_p]:m-0 [&_p]:mb-[5px] [&_p]:font-manrope [&_p]:text-base [&_p]:leading-[1.2] [&_p]:text-muted [&_p]:font-normal [&_p:last-child]:mb-0"
+                    >
+                      <div>
+                        <p>Категория: Премиум SUV</p>
+                      </div>
+                      <a
+                        class="car-card__btn font-normal bg-transparent border border-muted rounded-lg py-[13px] px-9 font-manrope text-base text-white cursor-pointer transition duration-300 hover:bg-[#3f3f3f66] max-[768px]:w-full"
+                        href="https://laocar.by/car/227-mercedes-g-class-63-amg.html"
+                        target="_blank"
+                        rel="noopener"
+                        >Подробнее</a
+                      >
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="swiper-slide">
+                <article
+                  class="car-card bg-panel2 rounded-2xl p-[15px] max-[767px]:p-0 max-w-[620px] mx-auto flex flex-col h-full box-border gap-5"
+                >
+                  <div
+                    class="car-card__image w-full max-w-[600px] aspect-[16/9] overflow-hidden rounded-lg [&>img]:w-full [&>img]:h-full [&>img]:object-cover"
+                  >
+                    <img
+                      src="/img/laocar-car-5.webp"
+                      alt="BMW M5 Competition"
+                    />
+                  </div>
+                  <div
+                    class="car-card__body bg-panel rounded-2xl p-[15px] flex flex-col flex-1 gap-5 max-[767px]:gap-[10px] [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:font-semibold [&>h3]:text-2xl [&>h3]:leading-[1.1] [&>h3]:text-white max-[767px]:[&>h3]:text-[22px]"
+                  >
+                    <h3>BMW M5 Competition</h3>
+                    <p
+                      class="car-card__price m-0 font-manrope text-2xl text-white"
+                    >
+                      670 $ / сутки
+                    </p>
+
+                    <div
+                      class="car-card__specs flex justify-between items-end mt-auto text-muted max-[768px]:flex-col max-[768px]:items-start max-[768px]:gap-[10px] [&>div]:min-h-[78px] [&_p]:m-0 [&_p]:mb-[5px] [&_p]:font-manrope [&_p]:text-base [&_p]:leading-[1.2] [&_p]:text-muted [&_p]:font-normal [&_p:last-child]:mb-0"
+                    >
+                      <div>
+                        <p>Категория: Спорткар</p>
+                      </div>
+                      <a
+                        class="car-card__btn font-normal bg-transparent border border-muted rounded-lg py-[13px] px-9 font-manrope text-base text-white cursor-pointer transition duration-300 hover:bg-[#3f3f3f66] max-[768px]:w-full"
+                        href="https://laocar.by/car/36-bmw-m5-competition.html"
+                        target="_blank"
+                        rel="noopener"
+                        >Подробнее</a
+                      >
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="swiper-slide">
+                <article
+                  class="car-card bg-panel2 rounded-2xl p-[15px] max-[767px]:p-0 max-w-[620px] mx-auto flex flex-col h-full box-border gap-5"
+                >
+                  <div
+                    class="car-card__image w-full max-w-[600px] aspect-[16/9] overflow-hidden rounded-lg [&>img]:w-full [&>img]:h-full [&>img]:object-cover"
+                  >
+                    <img
+                      src="/img/laocar-car-6.webp"
+                      alt="Porsche Cayenne Turbo GT"
+                    />
+                  </div>
+                  <div
+                    class="car-card__body bg-panel rounded-2xl p-[15px] flex flex-col flex-1 gap-5 max-[767px]:gap-[10px] [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:font-semibold [&>h3]:text-2xl [&>h3]:leading-[1.1] [&>h3]:text-white max-[767px]:[&>h3]:text-[22px]"
+                  >
+                    <h3>Porsche Cayenne Turbo GT</h3>
+                    <p
+                      class="car-card__price m-0 font-manrope text-2xl text-white"
+                    >
+                      840 $ / сутки
+                    </p>
+
+                    <div
+                      class="car-card__specs flex justify-between items-end mt-auto text-muted max-[768px]:flex-col max-[768px]:items-start max-[768px]:gap-[10px] [&>div]:min-h-[78px] [&_p]:m-0 [&_p]:mb-[5px] [&_p]:font-manrope [&_p]:text-base [&_p]:leading-[1.2] [&_p]:text-muted [&_p]:font-normal [&_p:last-child]:mb-0"
+                    >
+                      <div>
+                        <p>Категория: Премиум SUV</p>
+                      </div>
+                      <a
+                        class="car-card__btn font-normal bg-transparent border border-muted rounded-lg py-[13px] px-9 font-manrope text-base text-white cursor-pointer transition duration-300 hover:bg-[#3f3f3f66] max-[768px]:w-full"
+                        href="https://laocar.by/car/245-porsche-cayenne-turbo-gt.html"
+                        target="_blank"
+                        rel="noopener"
+                        >Подробнее</a
+                      >
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div
+              class="cars-swiper__prev absolute left-4 top-1/2 z-20 -translate-y-1/2 !w-12 !h-12 !rounded-lg !bg-[#3f3f3f66] !text-muted hover:!bg-accent hover:!text-white transition duration-300 flex items-center justify-center max-[767px]:left-2"
+              style="
+                position: absolute;
+                left: 16px;
+                top: 50%;
+                transform: translateY(-50%);
+              "
+            >
+              <svg
+                class="h-[10px] w-[10px]"
+                viewBox="0 0 10 10"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M8.5 1.5L2 5L8.5 8.5"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <div
+              class="cars-swiper__next absolute right-4 top-1/2 z-20 -translate-y-1/2 !w-12 !h-12 !rounded-lg !bg-[#3f3f3f66] !text-muted hover:!bg-accent hover:!text-white transition duration-300 flex items-center justify-center max-[767px]:right-2"
+              style="
+                position: absolute;
+                right: 16px;
+                top: 50%;
+                transform: translateY(-50%);
+              "
+            >
+              <svg
+                class="h-[10px] w-[10px]"
+                viewBox="0 0 10 10"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M1.5 1.5L8 5L1.5 8.5"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <div class="cars-swiper__pagination swiper-pagination"></div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="contact-cta mt-[60px] max-[767px]:mt-10"
+        id="contact-request"
+      >
+        <div class="container">
+          <div
+            class="contact-cta__inner flex gap-5 rounded-2xl bg-panel2 p-5 max-[1024px]:flex-col max-[767px]:p-4"
+          >
+            <div
+              class="contact-cta__left w-1/2 max-[1024px]:w-full flex flex-col justify-between gap-5"
+            >
+              <div class="contact-cta__intro">
+                <h2
+                  class="contact-cta__title c-heading m-0 mb-[30px] font-super text-[40px] font-medium uppercase text-white leading-[1.2] max-[767px]:text-[26px] max-[767px]:leading-[1.3] tracking-[0]"
+                >
+                  <span class="contact-cta__dot c-dot text-accent">•</span>
+                  Хотите
+                  <span class="contact-cta__accent c-accent text-accent"
+                    >заказать</span
+                  >
+                  авто?
+                </h2>
+                <p
+                  class="contact-cta__text mt-[14px] mb-0 font-manrope text-base font-normal text-muted leading-[1.35] max-w-[640px]"
+                >
+                  Оставьте заявку и наши специалисты свяжутся с Вами,
+                  проконсультируют и ответят на все вопросы. Или свяжитесь
+                  удобным для Вас способом:
+                </p>
+              </div>
+
+              <div
+                class="contact-cta__meta c-surface pt-[10px] px-5 pb-[15px] [&>p]:m-0 [&>p]:mb-[30px] [&>p]:font-manrope [&>p]:text-[20px] [&>p]:font-normal [&>p]:text-muted [&>p]:leading-[1.35] [&>p:last-of-type]:mb-[30px] [&_a]:text-muted [&_a]:no-underline max-[767px]:[&>p]:text-base bg-panel rounded-2xl"
+              >
+                <p>
+                  Телефоны:
+                  <a href="tel:+375333337744">+375 (33) 333-77-44</a> /
+                  <a href="tel:+375333337744">+375 (33) 333-77-44</a>
+                </p>
+                <p>
+                  Email:
+                  <a href="mailto:admin@laocar.by">admin@laocar.by</a>
+                </p>
+
+                <ul
+                  class="contact-cta__social flex items-end gap-[6px] m-0 p-0 list-none [&_a]:w-[58px] [&_a]:h-[58px] [&_a]:rounded-lg [&_a]:bg-violet [&_a]:text-white [&_a]:grid [&_a]:place-items-center [&_a]:transition-transform [&_a]:duration-300 [&_a:hover]:scale-110 [&_svg]:w-[38px] [&_svg]:h-[38px] [&_svg]:fill-current max-[767px]:[&_a]:w-[50px] max-[767px]:[&_a]:h-[50px] max-[767px]:[&_svg]:w-[30px] max-[767px]:[&_svg]:h-[30px]"
+                  aria-label="Связь в мессенджерах"
+                >
+                  <li>
+                    <a href="#" aria-label="Viber">
+                      <svg viewBox="0 0 512 512" aria-hidden="true">
+                        <path
+                          d="M444 49.9C431.3 38.2 379.9.9 265.3.4c0 0-135.1-8.1-200.9 52.3C27.8 89.3 14.9 143 13.5 209.5c-1.4 66.5-3.1 191.1 117 224.9h.1l-.1 51.6s-.8 20.9 13 25.1c16.6 5.2 26.4-10.7 42.3-27.8 8.7-9.4 20.7-23.2 29.8-33.7 82.2 6.9 145.3-8.9 152.5-11.2 16.6-5.4 110.5-17.4 125.7-142 15.8-128.6-7.6-209.8-49.8-246.5zM457.9 287c-12.9 104-89 110.6-103 115.1-6 1.9-61.5 15.7-131.2 11.2 0 0-52 62.7-68.2 79-5.3 5.3-11.1 4.8-11-5.7 0-6.9.4-85.7.4-85.7-.1 0-.1 0 0 0-101.8-28.2-95.8-134.3-94.7-189.8 1.1-55.5 11.6-101 42.6-131.6 55.7-50.5 170.4-43 170.4-43 96.9.4 143.3 29.6 154.1 39.4 35.7 30.6 53.9 103.8 40.6 211.1zm-139-80.8c.4 8.6-12.5 9.2-12.9.6-1.1-22-11.4-32.7-32.6-33.9-8.6-.5-7.8-13.4.7-12.9 27.9 1.5 43.4 17.5 44.8 46.2zm20.3 11.3c1-42.4-25.5-75.6-75.8-79.3-8.5-.6-7.6-13.5.9-12.9 58 4.2 88.9 44.1 87.8 92.5-.1 8.6-13.1 8.2-12.9-.3zm47 13.4c.1 8.6-12.9 8.7-12.9.1-.6-81.5-54.9-125.9-120.8-126.4-8.5-.1-8.5-12.9 0-12.9 73.7.5 133 51.4 133.7 139.2zM374.9 329v.2c-10.8 19-31 40-51.8 33.3l-.2-.3c-21.1-5.9-70.8-31.5-102.2-56.5-16.2-12.8-31-27.9-42.4-42.4-10.3-12.9-20.7-28.2-30.8-46.6-21.3-38.5-26-55.7-26-55.7-6.7-20.8 14.2-41 33.3-51.8h.2c9.2-4.8 18-3.2 23.9 3.9 0 0 12.4 14.8 17.7 22.1 5 6.8 11.7 17.7 15.2 23.8 6.1 10.9 2.3 22-3.7 26.6l-12 9.6c-6.1 4.9-5.3 14-5.3 14s17.8 67.3 84.3 84.3c0 0 9.1.8 14-5.3l9.6-12c4.6-6 15.7-9.8 26.6-3.7 14.7 8.3 33.4 21.2 45.8 32.9 7 5.7 8.6 14.4 3.8 23.6z"
+                        ></path>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://api.whatsapp.com/message/WWLWPOUFFCXTF1?autoload=1&app_absent=0"
+                      aria-label="WhatsApp"
+                    >
+                      <svg viewBox="0 0 448 512" aria-hidden="true">
+                        <path
+                          d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"
+                        ></path>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://t.me/+375333337744" aria-label="Telegram">
+                      <svg viewBox="0 0 448 512" aria-hidden="true">
+                        <path
+                          d="M446.7 98.6l-67.6 318.8c-5.1 22.5-18.4 28.1-37.3 17.5l-103-75.9-49.7 47.8c-5.5 5.5-10.1 10.1-20.7 10.1l7.4-104.9 190.9-172.5c8.3-7.4-1.8-11.5-12.9-4.1L117.8 284 16.2 252.2c-22.1-6.9-22.5-22.1 4.6-32.7L418.2 66.4c18.4-6.9 34.5 4.1 28.5 32.2z"
+                        ></path>
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="contact-cta__right w-1/2 max-[1024px]:w-full">
+              <form
+                class="contact-form c-surface w-full p-5 box-border font-manrope [&_input[type=text]]:w-full [&_input[type=email]]:w-full [&_input[type=tel]]:w-full [&_textarea]:w-full [&_input[type=text]]:bg-transparent [&_input[type=email]]:bg-transparent [&_input[type=tel]]:bg-transparent [&_textarea]:bg-transparent [&_input[type=text]]:border-0 [&_input[type=email]]:border-0 [&_input[type=tel]]:border-0 [&_textarea]:border-0 [&_input[type=text]]:border-b [&_input[type=email]]:border-b [&_input[type=tel]]:border-b [&_textarea]:border-b [&_input[type=text]]:border-[#3f3f3f] [&_input[type=email]]:border-[#3f3f3f] [&_input[type=tel]]:border-[#3f3f3f] [&_textarea]:border-[#3f3f3f] [&_input[type=text]]:py-3 [&_input[type=email]]:py-3 [&_input[type=tel]]:py-3 [&_textarea]:py-3 [&_input[type=text]]:mb-[17px] [&_input[type=email]]:mb-[17px] [&_input[type=tel]]:mb-[17px] [&_textarea]:mb-[17px] [&_input[type=text]]:text-[#f9f9f9] [&_input[type=email]]:text-[#f9f9f9] [&_input[type=tel]]:text-[#f9f9f9] [&_textarea]:text-[#f9f9f9] [&_input[type=text]]:text-base [&_input[type=email]]:text-base [&_input[type=tel]]:text-base [&_textarea]:text-base [&_input[type=text]]:outline-none [&_input[type=email]]:outline-none [&_input[type=tel]]:outline-none [&_textarea]:outline-none [&_textarea]:h-[60px] [&_textarea]:resize-y [&_input::placeholder]:text-[#7a7a7a] [&_textarea::placeholder]:text-[#7a7a7a] [&_input::placeholder]:text-base [&_textarea::placeholder]:text-base [&_button[type=submit]]:w-full [&_button[type=submit]]:bg-[#212121] [&_button[type=submit]]:text-[#f9f9f9] [&_button[type=submit]]:border-0 [&_button[type=submit]]:rounded-lg [&_button[type=submit]]:p-[14px] [&_button[type=submit]]:text-base [&_button[type=submit]]:cursor-pointer [&_button[type=submit]]:transition [&_button[type=submit]]:duration-300 [&_button[type=submit]:hover]:bg-[#1a1a1a] bg-panel rounded-2xl"
+                action="#contacts"
+                method="post"
+              >
+                <input
+                  type="text"
+                  name="your-name"
+                  placeholder="Имя"
+                  required
+                />
+                <input
+                  type="tel"
+                  name="your-phone"
+                  placeholder="Телефон"
+                  required
+                />
+                <input type="email" name="your-email" placeholder="E-mail" />
+                <textarea
+                  name="your-message"
+                  placeholder="Комментарий"
+                ></textarea>
+                <label
+                  class="contact-form__consent flex items-center mb-[17px] gap-[10px] [&_input[type=checkbox]]:w-[18px] [&_input[type=checkbox]]:h-[18px] [&_input[type=checkbox]]:m-0 [&_input[type=checkbox]]:cursor-pointer [&_span]:text-[#f9f9f9] [&_span]:font-manrope [&_span]:text-base [&_span]:font-normal [&_span]:leading-[1.3]"
+                >
+                  <input type="checkbox" name="consent" required />
+                  <span>Я даю согласие на обработку персональных данных</span>
+                </label>
+                <button
+                  class="c-action border-0 rounded-[10px] font-manrope font-medium cursor-pointer"
+                  type="submit"
+                >
+                  Отправить
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="advantages mt-[50px] max-[767px]:[&_.container]:px-5"
+        id="advantages"
+      >
+        <div class="container">
+          <h2
+            class="advantages__title c-heading m-0 font-super text-[40px] font-medium uppercase text-[#f9f9f9] leading-[1.2] max-[767px]:text-[26px] max-[767px]:leading-[1.3] tracking-[0]"
+          >
+            <span class="advantages__dot c-dot text-accent">•</span>
+            Преимущества покупки автомобиля
+            <span class="advantages__accent c-accent text-accent"
+              >из-за рубежа</span
+            >
+          </h2>
+
+          <div
+            class="advantages__grid mt-0 flex flex-wrap gap-y-0 gap-x-[15px] max-[767px]:mt-0 max-[767px]:flex-col max-[767px]:gap-y-[15px] max-[767px]:gap-x-0"
+          >
+            <article
+              class="adv-card c-surface mt-5 w-[calc((100%-45px)/4)] max-[1024px]:w-[calc((100%-15px)/2)] max-[767px]:w-full max-[767px]:mt-0 p-5 flex flex-col items-start gap-[15px] transition-transform duration-300 hover:-translate-y-[5px] bg-panel rounded-2xl"
+            >
+              <div
+                class="adv-card__icon leading-none mb-10 [&_svg]:w-[50px] [&_svg]:h-[50px]"
+              >
+                <svg
+                  fill="none"
+                  height="50"
+                  viewBox="0 0 50 50"
+                  width="50"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect fill="#181818" height="50" rx="8" width="50"></rect>
+                  <path
+                    d="M23.92 10.8133L14.5867 14.9599C13.6267 15.3866 13 16.3466 13 17.3999V23.6666C13 31.0666 18.12 37.9866 25 39.6666C31.88 37.9866 37 31.0666 37 23.6666V17.3999C37 16.3466 36.3733 15.3866 35.4133 14.9599L26.08 10.8133C25.4 10.5066 24.6 10.5066 23.92 10.8133ZM25 24.9866H34.3333C33.6267 30.4799 29.96 35.3733 25 36.9066V24.9999H15.6667V17.3999L25 13.2533V24.9866Z"
+                    fill="white"
+                  ></path>
+                </svg>
+              </div>
+              <h3
+                class="adv-card__title m-0 font-super text-2xl font-medium leading-7 text-white"
+              >
+                Гарантия и ТО
+              </h3>
+              <p
+                class="adv-card__text m-0 font-manrope text-base font-medium leading-5 text-muted"
+              >
+                Обслуживание и ремонт с использованием оригинальных запчастей
+              </p>
+            </article>
+
+            <article
+              class="adv-card c-surface mt-5 w-[calc((100%-45px)/4)] max-[1024px]:w-[calc((100%-15px)/2)] max-[767px]:w-full max-[767px]:mt-0 p-5 flex flex-col items-start gap-[15px] transition-transform duration-300 hover:-translate-y-[5px] bg-panel rounded-2xl"
+            >
+              <div
+                class="adv-card__icon leading-none mb-10 [&_svg]:w-[50px] [&_svg]:h-[50px]"
+              >
+                <svg
+                  fill="none"
+                  height="50"
+                  viewBox="0 0 51 50"
+                  width="51"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    fill="#181818"
+                    height="50"
+                    rx="8"
+                    width="50"
+                    x="0.75"
+                  ></rect>
+                  <g clip-path="url(#adv-clip-1)">
+                    <path
+                      d="M41.082 31.6667L34.4154 38.3333L29.7487 33.6667L31.7487 31.6667L34.4154 34.3333L39.082 29.6667L41.082 31.6667ZM25.7487 21C26.8096 21 27.827 21.4214 28.5771 22.1716C29.3273 22.9217 29.7487 23.9391 29.7487 25C29.7487 26.0609 29.3273 27.0783 28.5771 27.8284C27.827 28.5786 26.8096 29 25.7487 29C24.6878 29 23.6704 28.5786 22.9203 27.8284C22.1701 27.0783 21.7487 26.0609 21.7487 25C21.7487 23.9391 22.1701 22.9217 22.9203 22.1716C23.6704 21.4214 24.6878 21 25.7487 21ZM25.7487 31.6667C26.4154 31.6667 27.042 31.5733 27.642 31.3867C27.282 32.3333 27.082 33.2933 27.082 34.3333V34.9333L25.7487 35C19.082 35 13.3887 30.8533 11.082 25C13.3887 19.1467 19.082 15 25.7487 15C32.4154 15 38.1087 19.1467 40.4154 25C40.082 25.8533 39.6687 26.68 39.1887 27.4667C37.9887 26.7467 36.5754 26.3333 35.082 26.3333C34.042 26.3333 33.082 26.5333 32.1354 26.8933C32.322 26.2933 32.4154 25.6667 32.4154 25C32.4154 23.2319 31.713 21.5362 30.4627 20.286C29.2125 19.0357 27.5168 18.3333 25.7487 18.3333C23.9806 18.3333 22.2849 19.0357 21.0347 20.286C19.7844 21.5362 19.082 23.2319 19.082 25C19.082 26.7681 19.7844 28.4638 21.0347 29.714C22.2849 30.9643 23.9806 31.6667 25.7487 31.6667Z"
+                      fill="white"
+                    ></path>
+                  </g>
+                  <defs>
+                    <clipPath id="adv-clip-1">
+                      <rect
+                        fill="white"
+                        height="32"
+                        transform="translate(9.75 9)"
+                        width="32"
+                      ></rect>
+                    </clipPath>
+                  </defs>
+                </svg>
+              </div>
+              <h3
+                class="adv-card__title m-0 font-super text-2xl font-medium leading-7 text-white"
+              >
+                Проверенное авто
+              </h3>
+              <p
+                class="adv-card__text m-0 font-manrope text-base font-medium leading-5 text-muted"
+              >
+                Подтвержденный пробег и полная история обслуживания
+              </p>
+            </article>
+
+            <article
+              class="adv-card c-surface mt-5 w-[calc((100%-45px)/4)] max-[1024px]:w-[calc((100%-15px)/2)] max-[767px]:w-full max-[767px]:mt-0 p-5 flex flex-col items-start gap-[15px] transition-transform duration-300 hover:-translate-y-[5px] bg-panel rounded-2xl"
+            >
+              <div
+                class="adv-card__icon leading-none mb-10 [&_svg]:w-[50px] [&_svg]:h-[50px]"
+              >
+                <svg
+                  fill="none"
+                  height="50"
+                  viewBox="0 0 51 50"
+                  width="51"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    fill="#181818"
+                    height="50"
+                    rx="8"
+                    width="50"
+                    x="0.5"
+                  ></rect>
+                  <path
+                    d="M14.8346 37C14.1013 37 13.4737 36.7391 12.952 36.2173C12.4302 35.6956 12.1689 35.0676 12.168 34.3333V15.6667C12.168 14.9333 12.4293 14.3058 12.952 13.784C13.4746 13.2622 14.1022 13.0009 14.8346 13H36.168C36.9013 13 37.5293 13.2613 38.052 13.784C38.5746 14.3067 38.8355 14.9342 38.8346 15.6667V34.3333C38.8346 35.0667 38.5737 35.6947 38.052 36.2173C37.5302 36.74 36.9022 37.0009 36.168 37H14.8346ZM16.168 31.6667H22.8346V29H16.168V31.6667ZM28.9013 29L35.5013 22.4L33.6013 20.5L28.9013 25.2333L27.0013 23.3333L25.1346 25.2333L28.9013 29ZM16.168 26.3333H22.8346V23.6667H16.168V26.3333ZM16.168 21H22.8346V18.3333H16.168V21Z"
+                    fill="white"
+                  ></path>
+                </svg>
+              </div>
+              <h3
+                class="adv-card__title m-0 font-super text-2xl font-medium leading-7 text-white"
+              >
+                Чистая автоистория
+              </h3>
+              <p
+                class="adv-card__text m-0 font-manrope text-base font-medium leading-5 text-muted"
+              >
+                Лизинговые авто исключают участие в серьезных авариях
+              </p>
+            </article>
+
+            <article
+              class="adv-card c-surface mt-5 w-[calc((100%-45px)/4)] max-[1024px]:w-[calc((100%-15px)/2)] max-[767px]:w-full max-[767px]:mt-0 p-5 flex flex-col items-start gap-[15px] transition-transform duration-300 hover:-translate-y-[5px] bg-panel rounded-2xl"
+            >
+              <div
+                class="adv-card__icon leading-none mb-10 [&_svg]:w-[50px] [&_svg]:h-[50px]"
+              >
+                <svg
+                  fill="none"
+                  height="50"
+                  viewBox="0 0 51 50"
+                  width="51"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    fill="#181818"
+                    height="50"
+                    rx="8"
+                    width="50"
+                    x="0.25"
+                  ></rect>
+                  <path
+                    d="M24.6812 15.4913L24.9756 15.5233C23.9728 17.0265 23.5719 18.8518 23.8524 20.6369C24.102 22.2193 25.3164 23.1969 26.4044 23.6449L31.2732 25.6609C32.3612 26.1121 33.91 26.2801 35.2044 25.3393C36.2492 24.5785 37.0699 23.5506 37.5804 22.3633C37.8876 23.2913 38.0492 24.3313 38.0492 25.4929C38.0492 28.2977 37.1932 30.2641 36.3052 31.5393C35.8939 32.1327 35.4041 32.6677 34.8492 33.1297V35.4017C34.8492 36.0382 34.5964 36.6487 34.1463 37.0988C33.6962 37.5489 33.0857 37.8017 32.4492 37.8017H30.2348C29.7612 37.8 29.3075 37.6109 28.9729 37.2757C28.6384 36.9405 28.4501 36.4865 28.4492 36.0129C28.4494 35.9884 28.4448 35.9641 28.4356 35.9414C28.4263 35.9187 28.4127 35.8981 28.3954 35.8806C28.3782 35.8632 28.3576 35.8494 28.335 35.84C28.3124 35.8306 28.2881 35.8257 28.2636 35.8257H25.4348C25.4103 35.8257 25.386 35.8306 25.3634 35.84C25.3408 35.8494 25.3203 35.8632 25.303 35.8806C25.2858 35.8981 25.2721 35.9187 25.2629 35.9414C25.2537 35.9641 25.249 35.9884 25.2492 36.0129C25.2492 37.0001 24.4492 37.8001 23.4636 37.8001H21.2492C20.6127 37.8001 20.0022 37.5473 19.5522 37.0972C19.1021 36.6471 18.8492 36.0366 18.8492 35.4001V34.5393C18.7724 34.4945 18.6887 34.4428 18.598 34.3841C18.1372 34.0849 17.494 33.5873 16.6796 32.7617C15.8709 31.931 15.2193 30.9607 14.7564 29.8977C14.7117 29.7823 14.6398 29.6794 14.5467 29.5978C14.4537 29.5161 14.3423 29.4582 14.222 29.4289C13.7261 29.345 13.2759 29.0881 12.9514 28.7038C12.6269 28.3195 12.449 27.8327 12.4492 27.3297V24.9201C12.4492 23.9121 13.1772 23.0513 14.1708 22.8849C14.3596 22.8529 14.5692 22.6849 14.662 22.4001C14.9068 21.6545 15.3788 20.5521 16.246 19.6721C17.0107 18.9056 17.8887 18.2613 18.8492 17.7617V14.0593C18.8492 13.4945 19.2172 13.0945 19.6172 12.9329C20.0172 12.7713 20.5468 12.8017 20.9404 13.1809C21.4012 13.6257 22.0364 14.1841 22.7244 14.6465C23.43 15.1185 24.1132 15.4337 24.6812 15.4913ZM20.0492 24.2001C20.3675 24.2001 20.6727 24.0737 20.8977 23.8487C21.1228 23.6236 21.2492 23.3184 21.2492 23.0001C21.2492 22.6819 21.1228 22.3766 20.8977 22.1516C20.6727 21.9266 20.3675 21.8001 20.0492 21.8001C19.731 21.8001 19.4257 21.9266 19.2007 22.1516C18.9756 22.3766 18.8492 22.6819 18.8492 23.0001C18.8492 23.3184 18.9756 23.6236 19.2007 23.8487C19.4257 24.0737 19.731 24.2001 20.0492 24.2001ZM36.51 20.2561L36.5164 20.2657C36.4155 21.0151 36.1639 21.7363 35.7767 22.3858C35.3895 23.0353 34.8748 23.5997 34.2636 24.0449C33.5772 24.5441 32.6684 24.5089 31.8844 24.1841L27.0172 22.1681C26.2652 21.8561 25.6188 21.2753 25.4508 20.4881L25.4316 20.3825C25.3046 19.5878 25.3504 18.7751 25.5658 17.9998C25.7813 17.2244 26.1613 16.5045 26.68 15.8892C27.1987 15.274 27.844 14.7777 28.5718 14.4343C29.2996 14.0909 30.0929 13.9084 30.8976 13.8992C31.7023 13.89 32.4995 14.0544 33.235 14.3811C33.9704 14.7078 34.6268 15.1892 35.1594 15.7925C35.6921 16.3958 36.0884 17.1068 36.3215 17.877C36.5545 18.6473 36.6188 19.4588 36.51 20.2561Z"
+                    fill="white"
+                  ></path>
+                </svg>
+              </div>
+              <h3
+                class="adv-card__title m-0 font-super text-2xl font-medium leading-7 text-white"
+              >
+                Экономия денег
+              </h3>
+              <p
+                class="adv-card__text m-0 font-manrope text-base font-medium leading-5 text-muted"
+              >
+                Наши автомобили обходятся клиентам до 30% дешевле рыночной
+                стоимости
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing mt-[50px] mb-[50px] max-[767px]:mt-10" id="price">
+        <div class="container">
+          <div class="pricing__head mb-5 text-[0]">
+            <div
+              class="pricing__title-wrap inline-block align-top w-2/3 max-[1024px]:w-full"
+            >
+              <h2
+                class="pricing__title c-heading m-0 font-super text-[40px] font-medium uppercase text-[#f9f9f9] leading-[1.2] max-[767px]:text-[26px] max-[767px]:leading-[1.3] [&_span]:text-accent tracking-[0]"
+              >
+                <span class="c-accent text-accent">• Стоимость</span>
+                услуги авто на заказ
+              </h2>
+            </div>
+            <div
+              class="pricing__note inline-block align-top w-1/3 max-[1024px]:w-full max-[1024px]:mt-[10px] [&_p]:m-0 [&_p]:font-manrope [&_p]:text-base [&_p]:font-normal [&_p]:text-white [&_p]:leading-[1.35]"
+            >
+              <p>
+                Расчет осуществляются в белорусских рублях в соответствии с
+                законодательством РБ по курсу НБ РБ
+              </p>
+            </div>
+          </div>
+
+          <div class="pricing__cards flex flex-wrap gap-[15px]">
+            <article
+              class="pricing-card c-surface w-[calc((100%-15px)/2)] max-[767px]:w-full max-[767px]:min-h-0 p-5 flex flex-col justify-between transition-colors duration-[800ms] hover:bg-accent [&_hr]:border-0 [&_hr]:border-t [&_hr]:border-[#d1d1d1] [&_hr]:my-[15px] bg-panel rounded-2xl"
+            >
+              <div class="pricing-card__body">
+                <h3
+                  class="pricing-card__name m-0 mb-[10px] font-super text-2xl font-medium text-[#f9f9f9] leading-[1.2] max-[767px]:text-[21px]"
+                >
+                  Пакет «Оптимальный»
+                </h3>
+                <p
+                  class="pricing-card__price m-0 font-super text-[54px] font-medium leading-[47px] text-[#f9f9f9] max-[767px]:text-[45px]"
+                >
+                  1500 BYN
+                </p>
+                <hr />
+                <ul
+                  class="pricing-card__list list-none m-0 p-0 [&>li]:m-0 [&>li]:mb-[6px] [&>li]:font-manrope [&>li]:text-base [&>li]:font-normal [&>li]:leading-[1.35] [&>li]:text-[#f9f9f9]"
+                >
+                  <li>✓ Консультация и подбор автомобиля</li>
+                  <li>✓ Оформление комплекта документов</li>
+                  <li>
+                    ✓ Организация и контроль доставки автомобиля до СВХ Минска
+                  </li>
+                </ul>
+              </div>
+              <button
+                class="pricing-card__btn mt-4 w-full border border-white rounded-lg bg-transparent text-[#f9f9f9] py-[14px] px-4 font-manrope text-base font-normal cursor-pointer transition-colors duration-300 hover:bg-black/15"
+                data-open-lead-modal
+                type="button"
+              >
+                Консультация эксперта
+              </button>
+            </article>
+
+            <article
+              class="pricing-card c-surface pricing-card--premium w-[calc((100%-15px)/2)] max-[767px]:w-full max-[767px]:min-h-0 p-5 flex flex-col justify-between transition-colors duration-[800ms] hover:bg-accent [&_hr]:border-0 [&_hr]:border-t [&_hr]:border-[#d1d1d1] [&_hr]:my-[15px] bg-panel rounded-2xl"
+            >
+              <div class="pricing-card__body">
+                <h3
+                  class="pricing-card__name m-0 mb-[10px] font-super text-2xl font-medium text-[#f9f9f9] leading-[1.2] max-[767px]:text-[21px]"
+                >
+                  Пакет «Премиум»
+                </h3>
+                <p
+                  class="pricing-card__price m-0 font-super text-[54px] font-medium leading-[47px] text-[#f9f9f9] max-[767px]:text-[45px]"
+                >
+                  3000 BYN
+                </p>
+                <hr />
+                <ul
+                  class="pricing-card__list list-none m-0 p-0 [&>li]:m-0 [&>li]:mb-[6px] [&>li]:font-manrope [&>li]:text-base [&>li]:font-normal [&>li]:leading-[1.35] [&>li]:text-[#f9f9f9]"
+                >
+                  <li>✓ Консультация и подбор автомобиля</li>
+                  <li>✓ Оформление комплекта документов</li>
+                  <li>
+                    ✓ Организация и контроль доставки автомобиля до СВХ Минска
+                  </li>
+                  <li>✓ Сопровождение в таможне и ГАИ</li>
+                  <li>✓ Гарантия на автомобиль 5.000 км. или 30 дней*</li>
+                </ul>
+              </div>
+              <div class="pricing-card__foot mt-[14px]">
+                <p
+                  class="pricing-card__disclaimer m-0 font-manrope text-[14px] font-normal text-[#f9f9f9] leading-[1.35]"
+                >
+                  *Гарантия распространяется на двигатель, КПП и подвеску. Не
+                  распространяется на сцепление и маховик, тормозные колодки и
+                  диски
+                </p>
+                <button
+                  class="pricing-card__btn mt-4 w-full border border-white rounded-lg bg-transparent text-[#f9f9f9] py-[14px] px-4 font-manrope text-base font-normal cursor-pointer transition-colors duration-300 hover:bg-black/15"
+                  data-open-lead-modal
+                  type="button"
+                >
+                  Консультация эксперта
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="calc mt-[50px]" id="calculator">
+        <div class="container">
+          <h2
+            class="calc__title c-heading m-0 mb-5 font-super text-[40px] font-medium uppercase text-[#f9f9f9] leading-[1.2] max-[767px]:text-[26px] max-[767px]:leading-[1.3] [&_span]:text-accent tracking-[0]"
+          >
+            <span>• Калькулятор расходов</span>
+            для авто из Европы
+          </h2>
+
+          <div
+            id="car-calculator"
+            class="calc-box flex gap-[25px] bg-panel2 rounded-2xl p-5 font-manrope text-[#f9f9f9] leading-[1.2] max-[1024px]:flex-col max-[1024px]:gap-5 max-[767px]:p-[15px] max-[767px]:gap-[15px] [&_hr]:border-0 [&_hr]:border-t [&_hr]:border-[#d1d1d1] [&_hr]:my-[10px] [&_select]:bg-panel2 [&_select]:border [&_select]:border-[#d1d1d1] [&_select]:text-[#f9f9f9] [&_select]:text-base [&_select]:font-normal [&_select]:p-[15px] [&_select]:rounded-[9px] [&_select]:font-manrope [&_input[type=number]]:bg-panel2 [&_input[type=number]]:border [&_input[type=number]]:border-[#d1d1d1] [&_input[type=number]]:text-[#f9f9f9] [&_input[type=number]]:text-base [&_input[type=number]]:font-normal [&_input[type=number]]:p-[15px] [&_input[type=number]]:rounded-[9px] [&_input[type=number]]:font-manrope [&_input[type=radio]]:accent-accent [&_input[type=checkbox]]:accent-accent [&_input[type=radio]]:mr-[5px] [&_input[type=checkbox]]:mr-[5px] [&_input[type=radio]]:w-[19px] [&_input[type=checkbox]]:w-[19px] [&_input[type=radio]]:h-[19px] [&_input[type=checkbox]]:h-[19px] [&_input[type=radio]]:align-middle [&_input[type=checkbox]]:align-middle"
+          >
+            <div class="calc-box__left flex-[1.5] flex flex-col gap-[15px]">
+              <p
+                class="calc-box__description font-super m-0 text-2xl font-medium text-[#f9f9f9] max-[767px]:text-[20px]"
+              >
+                Цены приблизительные и предоставлены справочно.<br />
+                Более точную информацию узнавайте у менеджера компании.
+              </p>
+
+              <div
+                class="calc-box__columns flex gap-[15px] max-[1024px]:flex-col"
+              >
+                <div
+                  class="calc-box__column flex-1 flex flex-col gap-[15px] [&_label]:m-0 [&_label]:text-[#7a7a7a] [&_label]:text-base [&_label]:font-normal [&_p]:m-0 [&_p]:text-[#7a7a7a] [&_p]:text-base [&_p]:font-normal"
+                >
+                  <label for="car-age">Возраст транспорта</label>
+                  <select id="car-age">
+                    <option value="0">До 3 лет</option>
+                    <option value="1">3 - 5 лет</option>
+                    <option value="2">Старше 5 лет</option>
+                  </select>
+
+                  <label for="car-price">Стоимость автомобиля (BYN)</label>
+                  <input
+                    id="car-price"
+                    type="number"
+                    min="0"
+                    placeholder="Введите стоимость"
+                  />
+
+                  <p>Авто растамаживает:</p>
+                  <label
+                    ><input type="radio" name="owner" value="phys" checked />
+                    Физ. лицо</label
+                  >
+                  <label
+                    ><input id="benefit" type="checkbox" /> Льготная растаможка
+                    (Указ № 140)</label
+                  >
+                </div>
+
+                <div
+                  class="calc-box__column flex-1 flex flex-col gap-[15px] [&_label]:m-0 [&_label]:text-[#7a7a7a] [&_label]:text-base [&_label]:font-normal [&_p]:m-0 [&_p]:text-[#7a7a7a] [&_p]:text-base [&_p]:font-normal"
+                >
+                  <label for="engine">Объем двигателя, см³</label>
+                  <input
+                    id="engine"
+                    type="number"
+                    min="0"
+                    placeholder="Введите объем"
+                  />
+
+                  <label for="place">Место покупки автомобиля</label>
+                  <select id="place">
+                    <option value="salon">Автохаус</option>
+                    <option value="person">Физ. лицо</option>
+                  </select>
+
+                  <p>Тип двигателя:</p>
+                  <label
+                    ><input
+                      type="radio"
+                      name="engine-type"
+                      value="fuel"
+                      checked
+                    />
+                    Топливо</label
+                  >
+                  <label
+                    ><input type="radio" name="engine-type" value="electric" />
+                    Электро</label
+                  >
+                </div>
+              </div>
+
+              <hr />
+              <p
+                class="calc-box__note m-0 text-[14px] text-[#7a7a7a] font-normal"
+              >
+                Важно! Таможенные пошлины рассчитываются в белорусских рублях. В
+                случае необходимости пересчета иностранной валюты в белорусские
+                рубли используется официальный курс, установленный Национальным
+                банком Республики Беларусь.
+              </p>
+            </div>
+
+            <div
+              class="calc-box__right flex-1 bg-panel rounded-2xl py-5 px-[15px] flex flex-col gap-[15px] [&_h3]:m-0 [&_h3]:text-[#f9f9f9] [&_h3]:font-semibold [&_h3]:text-base [&_h3]:font-manrope max-[767px]:[&_h3]:text-[20px]"
+            >
+              <h3>Покупка и доставка:</h3>
+              <div
+                class="calc-row flex justify-between gap-3 max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[5px] [&_span]:font-normal [&_span]:text-base [&_span]:text-muted [&_span]:font-manrope [&_span:last-child]:text-[#f9f9f9] [&_span:last-child]:text-right"
+              >
+                <span>Стоимость автомобиля:</span
+                ><span id="priceDisplay">0 BYN</span>
+              </div>
+              <div
+                class="calc-row flex justify-between gap-3 max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[5px] [&_span]:font-normal [&_span]:text-base [&_span]:text-muted [&_span]:font-manrope [&_span:last-child]:text-[#f9f9f9] [&_span:last-child]:text-right"
+              >
+                <span>Покупка без НДС и оформление документов:</span
+                ><span id="buyDocs">0 BYN</span>
+              </div>
+              <div
+                class="calc-row flex justify-between gap-3 max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[5px] [&_span]:font-normal [&_span]:text-base [&_span]:text-muted [&_span]:font-manrope [&_span:last-child]:text-[#f9f9f9] [&_span:last-child]:text-right"
+              >
+                <span>Выкуп автомобиля:</span><span id="buyout">0 BYN</span>
+              </div>
+              <div
+                class="calc-row flex justify-between gap-3 max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[5px] [&_span]:font-normal [&_span]:text-base [&_span]:text-muted [&_span]:font-manrope [&_span:last-child]:text-[#f9f9f9] [&_span:last-child]:text-right"
+              >
+                <span>Сборы покупки и оформление документов:</span
+                ><span id="auctionFee">0 BYN</span>
+              </div>
+              <div
+                class="calc-row flex justify-between gap-3 max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[5px] [&_span]:font-normal [&_span]:text-base [&_span]:text-muted [&_span]:font-manrope [&_span:last-child]:text-[#f9f9f9] [&_span:last-child]:text-right"
+              >
+                <span>Доставка до Минска:</span><span id="delivery">0 BYN</span>
+              </div>
+              <div
+                class="calc-row flex justify-between gap-3 max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[5px] [&_span]:font-normal [&_span]:text-base [&_span]:text-muted [&_span]:font-manrope [&_span:last-child]:text-[#f9f9f9] [&_span:last-child]:text-right"
+              >
+                <span>Осмотр (при необходимости):</span
+                ><span id="inspection">0 BYN</span>
+              </div>
+              <div
+                class="calc-row flex justify-between gap-3 max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[5px] [&_span]:font-normal [&_span]:text-base [&_span]:text-muted [&_span]:font-manrope [&_span:last-child]:text-[#f9f9f9] [&_span:last-child]:text-right"
+              >
+                <span>Услуги LaoCar.by:</span><span id="wagen">1200 BYN</span>
+              </div>
+
+              <hr />
+              <h3>Растаможка и оформление:</h3>
+              <div
+                class="calc-row flex justify-between gap-3 max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[5px] [&_span]:font-normal [&_span]:text-base [&_span]:text-muted [&_span]:font-manrope [&_span:last-child]:text-[#f9f9f9] [&_span:last-child]:text-right"
+              >
+                <span>Таможенная пошлина:</span><span id="customs">0 BYN</span>
+              </div>
+              <div
+                class="calc-row flex justify-between gap-3 max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[5px] [&_span]:font-normal [&_span]:text-base [&_span]:text-muted [&_span]:font-manrope [&_span:last-child]:text-[#f9f9f9] [&_span:last-child]:text-right"
+              >
+                <span>Таможенный сбор:</span><span id="fee">120 BYN</span>
+              </div>
+              <div
+                class="calc-row flex justify-between gap-3 max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[5px] [&_span]:font-normal [&_span]:text-base [&_span]:text-muted [&_span]:font-manrope [&_span:last-child]:text-[#f9f9f9] [&_span:last-child]:text-right"
+              >
+                <span>Утилизационный сбор:</span><span id="util">0 BYN</span>
+              </div>
+              <div
+                class="calc-row flex justify-between gap-3 max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[5px] [&_span]:font-normal [&_span]:text-base [&_span]:text-muted [&_span]:font-manrope [&_span:last-child]:text-[#f9f9f9] [&_span:last-child]:text-right"
+              >
+                <span>Расходы на СВХ (услуги, стоянка, ЭПТС):</span
+                ><span id="svh">400 BYN</span>
+              </div>
+
+              <hr />
+              <h2
+                class="calc-box__total m-0 flex justify-between w-full font-semibold text-2xl text-[#f9f9f9] font-manrope max-[767px]:text-[20px]"
+              >
+                <span>Итого:</span><span id="total">0 BYN</span>
+              </h2>
+              <p
+                id="rate-info"
+                class="calc-box__rate m-0 border-t border-white/10 pt-2 text-[14px] text-white text-right font-manrope"
+              >
+                Курс НБ РБ: —
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about mt-[50px]" id="about">
+        <div class="container">
+          <div
+            class="about__inner flex justify-between gap-[50px] rounded-2xl bg-panel2 p-[15px] max-[1200px]:flex-col max-[1200px]:gap-5"
+          >
+            <div
+              class="about__text w-[45%] pt-[100px] pr-0 pb-0 pl-[45px] max-[1200px]:w-full max-[1200px]:p-5"
+            >
+              <h2
+                class="about__title c-heading m-0 font-super text-[40px] font-medium uppercase text-[#f9f9f9] leading-[1.2] max-[767px]:text-[25px] [&_span]:text-accent tracking-[0]"
+              >
+                <span class="c-dot text-accent">•</span> О компании
+              </h2>
+              <p
+                class="about__lead my-5 font-manrope text-2xl font-semibold leading-[30px] text-white max-[767px]:text-[20px] max-[767px]:leading-[1.35] [&_span]:text-accent"
+              >
+                laocar-trade.by — сервис автоуслуг в Минске: помогаем подобрать,
+                проверить и оформить автомобиль
+                <span>с полным сопровождением</span>
+                на каждом этапе сделки.
+              </p>
+              <p
+                class="about__desc m-0 font-manrope text-base font-normal text-muted leading-[1.35]"
+              >
+                Работаем прозрачно и по договору, учитываем задачи клиента и
+                заранее согласовываем все расходы. От первичной консультации и
+                подбора до передачи автомобиля и документов вы получаете
+                понятный процесс, регулярную отчётность и поддержку команды.
+              </p>
+            </div>
+
+            <div
+              class="about__features w-1/2 flex gap-[15px] max-[1200px]:w-full max-[767px]:flex-col max-[767px]:gap-[10px]"
+            >
+              <div
+                class="about__col w-1/2 grid gap-[15px] [&:first-child]:grid-rows-[420px_200px] [&:last-child]:grid-rows-[200px_200px_200px] max-[767px]:w-full max-[767px]:gap-[10px] max-[767px]:flex max-[767px]:flex-col"
+              >
+                <div
+                  class="about__media about__media--main rounded-lg bg-center bg-no-repeat bg-cover h-full bg-[url(/img/about-6020d16583.png)] max-[767px]:min-h-[300px] max-[767px]:h-auto"
+                ></div>
+                <article
+                  class="about-card c-surface rounded-lg p-[15px] flex flex-col justify-end gap-[10px] h-full max-[767px]:min-h-[130px] max-[767px]:h-auto [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:text-2xl [&>h3]:font-semibold [&>h3]:text-[#f9f9f9] [&>h3]:leading-[1.2] max-[767px]:[&>h3]:text-[22px] [&>p]:m-0 [&>p]:font-manrope [&>p]:text-base [&>p]:font-normal [&>p]:text-muted [&>p]:leading-[1.35] bg-panel rounded-2xl"
+                >
+                  <h3>Прозрачный процесс</h3>
+                  <p>
+                    Держим в курсе на каждом этапе: фиксируем ход работ и
+                    согласовываем ключевые решения до оплаты.
+                  </p>
+                </article>
+              </div>
+
+              <div
+                class="about__col w-1/2 grid gap-[15px] [&:first-child]:grid-rows-[420px_200px] [&:last-child]:grid-rows-[200px_200px_200px] max-[767px]:w-full max-[767px]:gap-[10px] max-[767px]:flex max-[767px]:flex-col"
+              >
+                <article
+                  class="about-card c-surface rounded-lg p-[15px] flex flex-col justify-end gap-[10px] h-full max-[767px]:min-h-[130px] max-[767px]:h-auto [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:text-2xl [&>h3]:font-semibold [&>h3]:text-[#f9f9f9] [&>h3]:leading-[1.2] max-[767px]:[&>h3]:text-[22px] [&>p]:m-0 [&>p]:font-manrope [&>p]:text-base [&>p]:font-normal [&>p]:text-muted [&>p]:leading-[1.35] bg-panel rounded-2xl"
+                >
+                  <h3>Контроль качества</h3>
+                  <p>
+                    Проверяем состояние автомобиля и документы до сделки, чтобы
+                    снизить риски и исключить скрытые проблемы.
+                  </p>
+                </article>
+                <article
+                  class="about-card c-surface rounded-lg p-[15px] flex flex-col justify-end gap-[10px] h-full max-[767px]:min-h-[130px] max-[767px]:h-auto [&>h3]:m-0 [&>h3]:font-manrope [&>h3]:text-2xl [&>h3]:font-semibold [&>h3]:text-[#f9f9f9] [&>h3]:leading-[1.2] max-[767px]:[&>h3]:text-[22px] [&>p]:m-0 [&>p]:font-manrope [&>p]:text-base [&>p]:font-normal [&>p]:text-muted [&>p]:leading-[1.35] bg-panel rounded-2xl"
+                >
+                  <h3>Сотрудничество по договору</h3>
+                  <p>
+                    Фиксируем условия в договоре, соблюдаем сроки и отвечаем за
+                    результат предоставляемых услуг.
+                  </p>
+                </article>
+                <div
+                  class="about__media about__media--small rounded-lg bg-center bg-no-repeat bg-cover h-full bg-[url(/img/about1-7a48f68fc4.png)] max-[767px]:min-h-[130px] max-[767px]:h-auto"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="docs-gallery mt-5 max-[767px]:hidden"
+        aria-label="Документы и отчеты"
+      >
+        <div class="container">
+          <div class="docs-gallery__row flex gap-[6px] items-stretch">
+            <a
+              href="/img/p13.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p13.png" alt="" loading="lazy"
+            /></a>
+            <a
+              href="/img/p11.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p11.png" alt="" loading="lazy"
+            /></a>
+            <a
+              href="/img/p10.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p10.png" alt="" loading="lazy"
+            /></a>
+            <a
+              href="/img/p9.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p9.png" alt="" loading="lazy"
+            /></a>
+            <a
+              href="/img/p8.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p8.png" alt="" loading="lazy"
+            /></a>
+            <a
+              href="/img/p7.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p7.png" alt="" loading="lazy"
+            /></a>
+            <a
+              href="/img/p6.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p6.png" alt="" loading="lazy"
+            /></a>
+            <a
+              href="/img/p5.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p5.png" alt="" loading="lazy"
+            /></a>
+            <a
+              href="/img/p4.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p4.png" alt="" loading="lazy"
+            /></a>
+            <a
+              href="/img/p3.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p3.png" alt="" loading="lazy"
+            /></a>
+            <a
+              href="/img/p2-1.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p2-1.png" alt="" loading="lazy"
+            /></a>
+            <a
+              href="/img/p1-1.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p1-1.png" alt="" loading="lazy"
+            /></a>
+            <a
+              href="/img/p2.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p2.png" alt="" loading="lazy"
+            /></a>
+            <a
+              href="/img/p1.png"
+              class="docs-gallery__item block leading-none flex-[1_1_0] min-w-0 [&>img]:w-full [&>img]:h-auto [&>img]:block"
+              ><img src="/img/p1.png" alt="" loading="lazy"
+            /></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq mt-[50px]" id="faq">
+        <div class="container">
+          <h2
+            class="faq__title c-heading m-0 font-super text-[40px] font-medium text-[#f9f9f9] max-[767px]:text-[26px] max-[767px]:leading-[1.3] [&_span]:text-accent uppercase tracking-[0]"
+          >
+            <span class="c-dot text-accent">•</span> Нас часто спрашивают
+          </h2>
+
+          <div
+            class="faq__panel mt-[15px] flex gap-[15px] rounded-2xl bg-panel2 p-[15px] max-[1024px]:flex-col"
+          >
+            <div class="faq__col w-1/2 max-[1024px]:w-full">
+              <article
+                data-faq-item
+                class="faq-item c-surface rounded-lg overflow-hidden mb-[15px] last:mb-0 bg-panel rounded-2xl"
+              >
+                <button
+                  data-faq-trigger
+                  class="faq-item__head w-full border-0 bg-panel text-[#f9f9f9] flex items-center justify-between gap-[15px] py-5 px-[15px] cursor-pointer text-left transition-colors duration-300"
+                  type="button"
+                  aria-expanded="false"
+                >
+                  <span
+                    class="faq-item__q font-manrope text-[18px] font-normal text-[#f9f9f9] max-[767px]:text-[17px]"
+                    >Зависит ли стоимость услуги от цены авто?</span
+                  >
+                  <span
+                    class="faq-item__icon relative w-[14px] h-[14px] shrink-0"
+                    ><span
+                      class="absolute left-0 top-1/2 h-px w-[14px] -translate-y-1/2 bg-[#f9f9f9]"
+                    ></span
+                    ><span
+                      data-faq-icon-vertical
+                      class="absolute left-0 top-1/2 h-px w-[14px] -translate-y-1/2 rotate-90 bg-[#f9f9f9] transition-opacity duration-300"
+                    ></span
+                  ></span>
+                </button>
+                <div
+                  data-faq-body
+                  class="faq-item__body hidden pt-[1px] pr-[15px] pb-[15px] pl-[25px] font-manrope text-base font-normal text-[#f9f9f9] bg-panel leading-[1.35]"
+                >
+                  Цена на наши услуги фиксирована, и не зависит от стоимости
+                  автомобиля.
+                </div>
+              </article>
+
+              <article
+                data-faq-item
+                class="faq-item c-surface rounded-lg overflow-hidden mb-[15px] last:mb-0 bg-panel rounded-2xl"
+              >
+                <button
+                  data-faq-trigger
+                  class="faq-item__head w-full border-0 bg-panel text-[#f9f9f9] flex items-center justify-between gap-[15px] py-5 px-[15px] cursor-pointer text-left transition-colors duration-300"
+                  type="button"
+                  aria-expanded="false"
+                >
+                  <span
+                    class="faq-item__q font-manrope text-[18px] font-normal text-[#f9f9f9] max-[767px]:text-[17px]"
+                    >Какие сроки доставки выбранного автомобиля?</span
+                  >
+                  <span
+                    class="faq-item__icon relative w-[14px] h-[14px] shrink-0"
+                    ><span
+                      class="absolute left-0 top-1/2 h-px w-[14px] -translate-y-1/2 bg-[#f9f9f9]"
+                    ></span
+                    ><span
+                      data-faq-icon-vertical
+                      class="absolute left-0 top-1/2 h-px w-[14px] -translate-y-1/2 rotate-90 bg-[#f9f9f9] transition-opacity duration-300"
+                    ></span
+                  ></span>
+                </button>
+                <div
+                  data-faq-body
+                  class="faq-item__body hidden pt-[1px] pr-[15px] pb-[15px] pl-[25px] font-manrope text-base font-normal text-[#f9f9f9] bg-panel leading-[1.35]"
+                >
+                  Доставка автомобиля в Беларусь занимает от 7 дней с момента
+                  покупки выбранного и одобренного авто.
+                </div>
+              </article>
+
+              <article
+                data-faq-item
+                class="faq-item c-surface rounded-lg overflow-hidden mb-[15px] last:mb-0 bg-panel rounded-2xl"
+              >
+                <button
+                  data-faq-trigger
+                  class="faq-item__head w-full border-0 bg-panel text-[#f9f9f9] flex items-center justify-between gap-[15px] py-5 px-[15px] cursor-pointer text-left transition-colors duration-300"
+                  type="button"
+                  aria-expanded="false"
+                >
+                  <span
+                    class="faq-item__q font-manrope text-[18px] font-normal text-[#f9f9f9] max-[767px]:text-[17px]"
+                    >Каким образом происходит оплата Ваших услуг?</span
+                  >
+                  <span
+                    class="faq-item__icon relative w-[14px] h-[14px] shrink-0"
+                    ><span
+                      class="absolute left-0 top-1/2 h-px w-[14px] -translate-y-1/2 bg-[#f9f9f9]"
+                    ></span
+                    ><span
+                      data-faq-icon-vertical
+                      class="absolute left-0 top-1/2 h-px w-[14px] -translate-y-1/2 rotate-90 bg-[#f9f9f9] transition-opacity duration-300"
+                    ></span
+                  ></span>
+                </button>
+                <div
+                  data-faq-body
+                  class="faq-item__body hidden pt-[1px] pr-[15px] pb-[15px] pl-[25px] font-manrope text-base font-normal text-[#f9f9f9] bg-panel leading-[1.35]"
+                >
+                  После подписания договора, средства перечисляются на счет
+                  организации.
+                </div>
+              </article>
+            </div>
+
+            <div class="faq__col w-1/2 max-[1024px]:w-full">
+              <article
+                data-faq-item
+                class="faq-item c-surface rounded-lg overflow-hidden mb-[15px] last:mb-0 bg-panel rounded-2xl"
+              >
+                <button
+                  data-faq-trigger
+                  class="faq-item__head w-full border-0 bg-panel text-[#f9f9f9] flex items-center justify-between gap-[15px] py-5 px-[15px] cursor-pointer text-left transition-colors duration-300"
+                  type="button"
+                  aria-expanded="false"
+                >
+                  <span
+                    class="faq-item__q font-manrope text-[18px] font-normal text-[#f9f9f9] max-[767px]:text-[17px]"
+                    >Какие гарантии, что Вы подберете хороший авто?</span
+                  >
+                  <span
+                    class="faq-item__icon relative w-[14px] h-[14px] shrink-0"
+                    ><span
+                      class="absolute left-0 top-1/2 h-px w-[14px] -translate-y-1/2 bg-[#f9f9f9]"
+                    ></span
+                    ><span
+                      data-faq-icon-vertical
+                      class="absolute left-0 top-1/2 h-px w-[14px] -translate-y-1/2 rotate-90 bg-[#f9f9f9] transition-opacity duration-300"
+                    ></span
+                  ></span>
+                </button>
+                <div
+                  data-faq-body
+                  class="faq-item__body hidden pt-[1px] pr-[15px] pb-[15px] pl-[25px] font-manrope text-base font-normal text-[#f9f9f9] bg-panel leading-[1.35]"
+                >
+                  По договору возвращаем все затраты, если автомобиль Вас не
+                  устроит.
+                </div>
+              </article>
+
+              <article
+                data-faq-item
+                class="faq-item c-surface rounded-lg overflow-hidden mb-[15px] last:mb-0 bg-panel rounded-2xl"
+              >
+                <button
+                  data-faq-trigger
+                  class="faq-item__head w-full border-0 bg-panel text-[#f9f9f9] flex items-center justify-between gap-[15px] py-5 px-[15px] cursor-pointer text-left transition-colors duration-300"
+                  type="button"
+                  aria-expanded="false"
+                >
+                  <span
+                    class="faq-item__q font-manrope text-[18px] font-normal text-[#f9f9f9] max-[767px]:text-[17px]"
+                    >Сколько времени займет поиск автомобиля?</span
+                  >
+                  <span
+                    class="faq-item__icon relative w-[14px] h-[14px] shrink-0"
+                    ><span
+                      class="absolute left-0 top-1/2 h-px w-[14px] -translate-y-1/2 bg-[#f9f9f9]"
+                    ></span
+                    ><span
+                      data-faq-icon-vertical
+                      class="absolute left-0 top-1/2 h-px w-[14px] -translate-y-1/2 rotate-90 bg-[#f9f9f9] transition-opacity duration-300"
+                    ></span
+                  ></span>
+                </button>
+                <div
+                  data-faq-body
+                  class="faq-item__body hidden pt-[1px] pr-[15px] pb-[15px] pl-[25px] font-manrope text-base font-normal text-[#f9f9f9] bg-panel leading-[1.35]"
+                >
+                  Подберём и доставим авто из Европы за 3-4 недели.
+                </div>
+              </article>
+
+              <article
+                data-faq-item
+                class="faq-item c-surface rounded-lg overflow-hidden mb-[15px] last:mb-0 bg-panel rounded-2xl"
+              >
+                <button
+                  data-faq-trigger
+                  class="faq-item__head w-full border-0 bg-panel text-[#f9f9f9] flex items-center justify-between gap-[15px] py-5 px-[15px] cursor-pointer text-left transition-colors duration-300"
+                  type="button"
+                  aria-expanded="false"
+                >
+                  <span
+                    class="faq-item__q font-manrope text-[18px] font-normal text-[#f9f9f9] max-[767px]:text-[17px]"
+                    >Что требуется от меня для заказа авто из Европы?</span
+                  >
+                  <span
+                    class="faq-item__icon relative w-[14px] h-[14px] shrink-0"
+                    ><span
+                      class="absolute left-0 top-1/2 h-px w-[14px] -translate-y-1/2 bg-[#f9f9f9]"
+                    ></span
+                    ><span
+                      data-faq-icon-vertical
+                      class="absolute left-0 top-1/2 h-px w-[14px] -translate-y-1/2 rotate-90 bg-[#f9f9f9] transition-opacity duration-300"
+                    ></span
+                  ></span>
+                </button>
+                <div
+                  data-faq-body
+                  class="faq-item__body hidden pt-[1px] pr-[15px] pb-[15px] pl-[25px] font-manrope text-base font-normal text-[#f9f9f9] bg-panel leading-[1.35]"
+                >
+                  Оставить заявку на сайте или позвонить. Мы подробно Вас
+                  проконсультируем по дальнейшим действиям. Останется только
+                  заехать в офис для подписания договора.
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews mt-[50px]" id="reviews">
+        <div class="container">
+          <div
+            class="reviews__head flex justify-between items-end gap-5 max-[1024px]:flex-col max-[1024px]:items-start"
+          >
+            <h2
+              class="reviews__title c-heading m-0 font-super text-[40px] font-medium uppercase text-white max-[767px]:text-[26px] max-[767px]:leading-[1.3] [&_span]:text-accent tracking-[0]"
+            >
+              <span class="c-dot text-accent">•</span> Отзывы наших клиентов
+            </h2>
+            <div
+              class="reviews__badges w-[49%] flex gap-[15px] justify-end items-end max-[1024px]:w-full max-[1024px]:justify-start max-[767px]:flex-wrap"
+            >
+              <iframe
+                src="https://yandex.ru/sprav/widget/rating-badge/34531086783?type=rating"
+                width="150"
+                height="50"
+                frameborder="0"
+                loading="lazy"
+                class="shrink-0"
+              ></iframe>
+              <iframe
+                frameborder="0"
+                width="150"
+                height="50"
+                src="https://widget.2gis.ru/api/widget?org_id=70000001100358841&amp;branch_id=70000001100358842&amp;size=medium&amp;theme=light"
+                loading="lazy"
+                class="shrink-0"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="reviews__body mt-[15px]">
+            <div
+              class="swiper reviews-swiper [&_.swiper-pagination]:relative [&_.swiper-pagination]:mt-[10px] [&_.swiper-pagination-bullet]:bg-white/40 [&_.swiper-pagination-bullet]:opacity-100 [&_.swiper-pagination-bullet-active]:!bg-accent"
+            >
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <article
+                    class="h-full rounded-2xl bg-panel p-5 border border-white/10 flex flex-col gap-4"
+                  >
+                    <div class="flex flex-col gap-2">
+                      <div class="flex items-center justify-between gap-3">
+                        <h3
+                          class="m-0 text-white font-semibold text-[20px] leading-[1.2]"
+                        >
+                          Алина Громова
+                        </h3>
+                        <span
+                          class="text-[#ffc107] text-[18px] leading-none"
+                          aria-label="5 из 5"
+                          >★★★★★</span
+                        >
+                      </div>
+                      <a
+                        href="https://laocar.by/car/257-bmw-750li.html"
+                        target="_blank"
+                        rel="noopener"
+                        class="text-accent no-underline text-[15px] leading-[1.3]"
+                        >BMW 750Li</a
+                      >
+                      <p class="m-0 text-muted text-[14px] leading-[1.3]">
+                        12 февраля 2026
+                      </p>
+                    </div>
+                    <p class="m-0 text-[#d9d9da] text-[16px] leading-[1.45]">
+                      BMW 750Li — автомобиль бизнес-класса с безупречным уровнем
+                      комфорта. Плавный ход, просторный задний ряд и продуманная
+                      шумоизоляция создают ощущение премиального пространства.
+                    </p>
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article
+                    class="h-full rounded-2xl bg-panel p-5 border border-white/10 flex flex-col gap-4"
+                  >
+                    <div class="flex flex-col gap-2">
+                      <div class="flex items-center justify-between gap-3">
+                        <h3
+                          class="m-0 text-white font-semibold text-[20px] leading-[1.2]"
+                        >
+                          Владислав Кузнецов
+                        </h3>
+                        <span
+                          class="text-[#ffc107] text-[18px] leading-none"
+                          aria-label="5 из 5"
+                          >★★★★★</span
+                        >
+                      </div>
+                      <a
+                        href="https://laocar.by/car/258-tesla-model-x-p100d.html"
+                        target="_blank"
+                        rel="noopener"
+                        class="text-accent no-underline text-[15px] leading-[1.3]"
+                        >Tesla Model X P100D</a
+                      >
+                      <p class="m-0 text-muted text-[14px] leading-[1.3]">
+                        25 февраля 2026
+                      </p>
+                    </div>
+                    <p class="m-0 text-[#d9d9da] text-[16px] leading-[1.45]">
+                      Tesla Model X P100D — один из самых впечатляющих
+                      электромобилей, на которых доводилось ездить. Мгновенный
+                      разгон, просторный салон и эффектные двери Falcon Wing
+                      делают каждую поездку особенной.
+                    </p>
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article
+                    class="h-full rounded-2xl bg-panel p-5 border border-white/10 flex flex-col gap-4"
+                  >
+                    <div class="flex flex-col gap-2">
+                      <div class="flex items-center justify-between gap-3">
+                        <h3
+                          class="m-0 text-white font-semibold text-[20px] leading-[1.2]"
+                        >
+                          Оксана Бондаренко
+                        </h3>
+                        <span
+                          class="text-[#ffc107] text-[18px] leading-none"
+                          aria-label="5 из 5"
+                          >★★★★★</span
+                        >
+                      </div>
+                      <a
+                        href="https://laocar.by/car/259-deepal-s05-max.html"
+                        target="_blank"
+                        rel="noopener"
+                        class="text-accent no-underline text-[15px] leading-[1.3]"
+                        >Deepal S05 Max</a
+                      >
+                      <p class="m-0 text-muted text-[14px] leading-[1.3]">
+                        1 марта 2026
+                      </p>
+                    </div>
+                    <p class="m-0 text-[#d9d9da] text-[16px] leading-[1.45]">
+                      Deepal S05 Max — современный кроссовер с ярким дизайном и
+                      высоким уровнем технологий. Автомобиль приятно удивил
+                      комфортом в салоне, мягкой подвеской и удобными
+                      ассистентами для города.
+                    </p>
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article
+                    class="h-full rounded-2xl bg-panel p-5 border border-white/10 flex flex-col gap-4"
+                  >
+                    <div class="flex flex-col gap-2">
+                      <div class="flex items-center justify-between gap-3">
+                        <h3
+                          class="m-0 text-white font-semibold text-[20px] leading-[1.2]"
+                        >
+                          Павел Романюк
+                        </h3>
+                        <span
+                          class="text-[#ffc107] text-[18px] leading-none"
+                          aria-label="5 из 5"
+                          >★★★★★</span
+                        >
+                      </div>
+                      <a
+                        href="https://laocar.by/car/212-bmw-x5-30d.html"
+                        target="_blank"
+                        rel="noopener"
+                        class="text-accent no-underline text-[15px] leading-[1.3]"
+                        >BMW X5 3.0d</a
+                      >
+                      <p class="m-0 text-muted text-[14px] leading-[1.3]">
+                        6 марта 2026
+                      </p>
+                    </div>
+                    <p class="m-0 text-[#d9d9da] text-[16px] leading-[1.45]">
+                      BMW X5 3.0d — мощный и надёжный дизельный SUV, который
+                      уверенно чувствует себя как в городе, так и на трассе.
+                      Отличная динамика, экономичный расход и просторный салон
+                      делают его универсальным выбором.
+                    </p>
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article
+                    class="h-full rounded-2xl bg-panel p-5 border border-white/10 flex flex-col gap-4"
+                  >
+                    <div class="flex flex-col gap-2">
+                      <div class="flex items-center justify-between gap-3">
+                        <h3
+                          class="m-0 text-white font-semibold text-[20px] leading-[1.2]"
+                        >
+                          Артём Соколов
+                        </h3>
+                        <span
+                          class="text-[#ffc107] text-[18px] leading-none"
+                          aria-label="5 из 5"
+                          >★★★★★</span
+                        >
+                      </div>
+                      <a
+                        href="https://laocar.by/car/255-rolls-royce-cullinan-black-badge.html"
+                        target="_blank"
+                        rel="noopener"
+                        class="text-accent no-underline text-[15px] leading-[1.3]"
+                        >Rolls-Royce Cullinan Black Badge</a
+                      >
+                      <p class="m-0 text-muted text-[14px] leading-[1.3]">
+                        10 февраля 2026
+                      </p>
+                    </div>
+                    <p class="m-0 text-[#d9d9da] text-[16px] leading-[1.45]">
+                      Rolls-Royce Cullinan Black Badge — абсолютное воплощение
+                      роскоши и статуса. Мощный двигатель сочетается с идеальной
+                      плавностью хода, а каждая деталь интерьера выполнена на
+                      высшем уровне.
+                    </p>
+                  </article>
+                </div>
+              </div>
+              <div class="reviews-swiper__pagination swiper-pagination"></div>
+            </div>
+
+            <a
+              class="reviews__cta mt-[15px] block w-full text-center no-underline bg-panel text-[#f9f9f9] py-[15px] px-[30px] rounded-lg font-manrope text-base font-normal cursor-pointer"
+              href="https://maps.app.goo.gl/bfE3D428jypkd5vj9"
+              target="_blank"
+              rel="noopener"
+              >Оставить отзыв</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="social mt-[50px] max-[767px]:mt-10" id="instagram">
+        <div class="container">
+          <div
+            class="social__head flex items-center max-[1024px]:flex-col max-[1024px]:items-start max-[1024px]:gap-[10px]"
+          >
+            <h2
+              class="social__title c-heading m-0 font-super text-[40px] font-medium uppercase text-white max-[767px]:text-[26px] max-[767px]:leading-[1.3] [&_span]:text-accent tracking-[0]"
+            >
+              <span class="c-dot text-accent">•</span> следите за нами в
+              <span class="c-accent text-accent">инстаграм</span>
+            </h2>
+            <a
+              class="social__meta ml-auto inline-flex items-center gap-[10px] text-white no-underline font-manrope text-[20px] max-[1024px]:ml-0 max-[767px]:text-[18px]"
+              href="https://www.instagram.com/laocar.by/"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="social__icon leading-none">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="36"
+                  height="36"
+                  viewBox="0 0 36 36"
+                  fill="none"
+                >
+                  <path
+                    d="M19.5429 3C21.2304 3.0045 22.0869 3.0135 22.8264 3.0345L23.1174 3.045C23.4534 3.057 23.7849 3.072 24.1854 3.09C25.7814 3.165 26.8704 3.417 27.8259 3.7875C28.8159 4.1685 29.6499 4.6845 30.4839 5.517C31.2469 6.2666 31.8371 7.17371 32.2134 8.175C32.5839 9.1305 32.8359 10.2195 32.9109 11.817C32.9289 12.216 32.9439 12.5475 32.9559 12.885L32.9649 13.176C32.9874 13.914 32.9964 14.7705 32.9994 16.458L33.0009 17.577V19.542C33.0045 20.6361 32.993 21.7302 32.9664 22.824L32.9574 23.115C32.9454 23.4525 32.9304 23.784 32.9124 24.183C32.8374 25.7805 32.5824 26.868 32.2134 27.825C31.8371 28.8263 31.2469 29.7334 30.4839 30.483C29.7343 31.246 28.8271 31.8363 27.8259 32.2125C26.8704 32.583 25.7814 32.835 24.1854 32.91L23.1174 32.955L22.8264 32.964C22.0869 32.985 21.2304 32.9955 19.5429 32.9985L18.4239 33H16.4604C15.3657 33.0039 14.2711 32.9924 13.1769 32.9655L12.8859 32.9565C12.5298 32.943 12.1738 32.9275 11.8179 32.91C10.2219 32.835 9.13285 32.583 8.17585 32.2125C7.1751 31.8361 6.26852 31.2459 5.51935 30.483C4.75577 29.7336 4.16502 28.8264 3.78835 27.825C3.41785 26.8695 3.16585 25.7805 3.09085 24.183L3.04585 23.115L3.03835 22.824C3.0107 21.7302 2.9982 20.6361 3.00085 19.542V16.458C2.9967 15.3639 3.0077 14.2698 3.03385 13.176L3.04435 12.885C3.05635 12.5475 3.07135 12.216 3.08935 11.817C3.16435 10.2195 3.41635 9.132 3.78685 8.175C4.16439 7.1733 4.75619 6.26615 5.52085 5.517C6.26958 4.75432 7.17563 4.16411 8.17585 3.7875C9.13285 3.417 10.2204 3.165 11.8179 3.09C12.2169 3.072 12.5499 3.057 12.8859 3.045L13.1769 3.036C14.2706 3.00935 15.3647 2.99785 16.4589 3.0015L19.5429 3ZM18.0009 10.5C16.0117 10.5 14.1041 11.2902 12.6976 12.6967C11.291 14.1032 10.5009 16.0109 10.5009 18C10.5009 19.9891 11.291 21.8968 12.6976 23.3033C14.1041 24.7098 16.0117 25.5 18.0009 25.5C19.99 25.5 21.8976 24.7098 23.3042 23.3033C24.7107 21.8968 25.5009 19.9891 25.5009 18C25.5009 16.0109 24.7107 14.1032 23.3042 12.6967C21.8976 11.2902 19.99 10.5 18.0009 10.5ZM18.0009 13.5C18.5918 13.4999 19.177 13.6162 19.723 13.8423C20.269 14.0683 20.7651 14.3997 21.1831 14.8175C21.601 15.2353 21.9325 15.7313 22.1588 16.2772C22.385 16.8232 22.5015 17.4083 22.5016 17.9993C22.5017 18.5902 22.3854 19.1754 22.1593 19.7214C21.9333 20.2674 21.6019 20.7635 21.1841 21.1814C20.7663 21.5994 20.2703 21.9309 19.7244 22.1572C19.1784 22.3834 18.5933 22.4999 18.0024 22.5C16.8089 22.5 15.6643 22.0259 14.8204 21.182C13.9765 20.3381 13.5024 19.1935 13.5024 18C13.5024 16.8065 13.9765 15.6619 14.8204 14.818C15.6643 13.9741 16.8089 13.5 18.0024 13.5M25.8774 8.25C25.3801 8.25 24.9032 8.44754 24.5515 8.79917C24.1999 9.15081 24.0024 9.62772 24.0024 10.125C24.0024 10.6223 24.1999 11.0992 24.5515 11.4508C24.9032 11.8025 25.3801 12 25.8774 12C26.3746 12 26.8515 11.8025 27.2032 11.4508C27.5548 11.0992 27.7524 10.6223 27.7524 10.125C27.7524 9.62772 27.5548 9.15081 27.2032 8.79917C26.8515 8.44754 26.3746 8.25 25.8774 8.25Z"
+                    fill="#EEEEEE"
+                  ></path>
+                </svg>
+              </span>
+              <span>@laocar.by</span>
+            </a>
+          </div>
+
+          <div
+            class="social__grid mt-[15px] grid grid-cols-3 gap-[14px] max-[767px]:grid-cols-1"
+          >
+            <a
+              href="https://www.instagram.com/p/DUc_gIajTZ0/"
+              target="_blank"
+              rel="noopener"
+              class="social__item group rounded-2xl overflow-hidden block relative aspect-[4/5] [&>img]:w-full [&>img]:h-full [&>img]:object-cover [&>img]:block [&>iframe]:w-[calc(100%+48px)] [&>iframe]:max-w-none [&>iframe]:h-full [&>iframe]:w-full [&>iframe]:border-0 [&>iframe]:block [&>iframe]:bg-white [&>iframe]:pointer-events-none max-[767px]:[&>iframe]:w-[calc(100%+36px)]"
+              ><span
+                aria-hidden="true"
+                class="pointer-events-none absolute inset-0 bg-black/0 transition-opacity duration-300 group-hover:bg-black/[0.17]"
+              ></span
+              ><iframe
+                src="https://www.instagram.com/p/DUc_gIajTZ0/embed"
+                loading="lazy"
+                scrolling="no"
+                title="Instagram post 1"
+              ></iframe
+            ></a>
+            <a
+              href="https://www.instagram.com/p/DRuIVK7DGKQ/"
+              target="_blank"
+              rel="noopener"
+              class="social__item group rounded-2xl overflow-hidden block relative aspect-[4/5] [&>img]:w-full [&>img]:h-full [&>img]:object-cover [&>img]:block [&>iframe]:w-[calc(100%+48px)] [&>iframe]:max-w-none [&>iframe]:h-full [&>iframe]:w-full [&>iframe]:border-0 [&>iframe]:block [&>iframe]:bg-white [&>iframe]:pointer-events-none max-[767px]:[&>iframe]:w-[calc(100%+36px)]"
+              ><span
+                aria-hidden="true"
+                class="pointer-events-none absolute inset-0 bg-black/0 transition-opacity duration-300 group-hover:bg-black/[0.17]"
+              ></span
+              ><iframe
+                src="https://www.instagram.com/p/DRuIVK7DGKQ/embed"
+                loading="lazy"
+                scrolling="no"
+                title="Instagram post 2"
+              ></iframe
+            ></a>
+            <a
+              href="https://www.instagram.com/p/DLQfKrwNWzm/"
+              target="_blank"
+              rel="noopener"
+              class="social__item group rounded-2xl overflow-hidden block relative aspect-[4/5] [&>img]:w-full [&>img]:h-full [&>img]:object-cover [&>img]:block [&>iframe]:w-[calc(100%+48px)] [&>iframe]:max-w-none [&>iframe]:h-full [&>iframe]:w-full [&>iframe]:border-0 [&>iframe]:block [&>iframe]:bg-white [&>iframe]:pointer-events-none max-[767px]:[&>iframe]:w-[calc(100%+36px)]"
+              ><span
+                aria-hidden="true"
+                class="pointer-events-none absolute inset-0 bg-black/0 transition-opacity duration-300 group-hover:bg-black/[0.17]"
+              ></span
+              ><iframe
+                src="https://www.instagram.com/p/DLQfKrwNWzm/embed"
+                loading="lazy"
+                scrolling="no"
+                title="Instagram post 3"
+              ></iframe
+            ></a>
+            <a
+              href="https://www.instagram.com/p/DU6aIp1DVGA/"
+              target="_blank"
+              rel="noopener"
+              class="social__item group rounded-2xl overflow-hidden block relative aspect-[4/5] [&>img]:w-full [&>img]:h-full [&>img]:object-cover [&>img]:block [&>iframe]:w-[calc(100%+48px)] [&>iframe]:max-w-none [&>iframe]:h-full [&>iframe]:w-full [&>iframe]:border-0 [&>iframe]:block [&>iframe]:bg-white [&>iframe]:pointer-events-none max-[767px]:[&>iframe]:w-[calc(100%+36px)]"
+              ><span
+                aria-hidden="true"
+                class="pointer-events-none absolute inset-0 bg-black/0 transition-opacity duration-300 group-hover:bg-black/[0.17]"
+              ></span
+              ><iframe
+                src="https://www.instagram.com/p/DU6aIp1DVGA/embed"
+                loading="lazy"
+                scrolling="no"
+                title="Instagram post 4"
+              ></iframe
+            ></a>
+            <a
+              href="https://www.instagram.com/p/DSqQpdcjbY8/"
+              target="_blank"
+              rel="noopener"
+              class="social__item group rounded-2xl overflow-hidden block relative aspect-[4/5] [&>img]:w-full [&>img]:h-full [&>img]:object-cover [&>img]:block [&>iframe]:w-[calc(100%+48px)] [&>iframe]:max-w-none [&>iframe]:h-full [&>iframe]:w-full [&>iframe]:border-0 [&>iframe]:block [&>iframe]:bg-white [&>iframe]:pointer-events-none max-[767px]:[&>iframe]:w-[calc(100%+36px)]"
+              ><span
+                aria-hidden="true"
+                class="pointer-events-none absolute inset-0 bg-black/0 transition-opacity duration-300 group-hover:bg-black/[0.17]"
+              ></span
+              ><iframe
+                src="https://www.instagram.com/p/DSqQpdcjbY8/embed"
+                loading="lazy"
+                scrolling="no"
+                title="Instagram post 5"
+              ></iframe
+            ></a>
+            <a
+              href="https://www.instagram.com/p/DSO91a1DOQC/"
+              target="_blank"
+              rel="noopener"
+              class="social__item group rounded-2xl overflow-hidden block relative aspect-[4/5] [&>img]:w-full [&>img]:h-full [&>img]:object-cover [&>img]:block [&>iframe]:w-[calc(100%+48px)] [&>iframe]:max-w-none [&>iframe]:h-full [&>iframe]:w-full [&>iframe]:border-0 [&>iframe]:block [&>iframe]:bg-white [&>iframe]:pointer-events-none max-[767px]:[&>iframe]:w-[calc(100%+36px)]"
+              ><span
+                aria-hidden="true"
+                class="pointer-events-none absolute inset-0 bg-black/0 transition-opacity duration-300 group-hover:bg-black/[0.17]"
+              ></span
+              ><iframe
+                src="https://www.instagram.com/p/DSO91a1DOQC/embed"
+                loading="lazy"
+                scrolling="no"
+                title="Instagram post 6"
+              ></iframe
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-ask mt-[50px] max-[767px]:mt-10">
+        <div class="container">
+          <div
+            class="contact-ask__inner flex gap-5 bg-panel2 rounded-2xl p-5 max-[1024px]:flex-col"
+          >
+            <div
+              class="contact-ask__left flex flex-col gap-[27px] w-1/2 max-[1024px]:w-full"
+            >
+              <h2
+                class="contact-ask__title c-heading m-0 font-super text-[40px] font-medium uppercase text-white leading-[1.2] max-[767px]:text-[26px] max-[767px]:leading-[1.3] [&_span]:text-accent tracking-[0]"
+              >
+                <span class="c-dot text-accent">•</span> Остались
+                <span class="c-accent text-accent">вопросы?</span>
+              </h2>
+              <p
+                class="contact-ask__text mt-4 mb-0 font-manrope text-base font-normal leading-[1.4] text-muted"
+              >
+                Оставьте заявку и наши специалисты свяжутся с Вами,
+                проконсультируют и ответят на все вопросы.
+                <br /><br />
+                Или свяжитесь удобным для Вас способом:
+              </p>
+
+              <div
+                class="contact-ask__meta c-surface mt-[18px] py-4 px-5 [&>p]:m-0 [&>p]:mb-4 [&>p]:font-manrope [&>p]:text-[20px] [&>p]:font-normal [&>p]:leading-[1.35] [&>p]:text-muted [&>p:last-child]:mb-5 [&_a]:text-muted [&_a]:no-underline max-[767px]:[&>p]:text-base bg-panel rounded-2xl"
+              >
+                <p>
+                  Телефоны:
+                  <a href="tel:+375333337744">+375 (33) 333-77-44</a> /
+                  <a href="tel:+375333337744">+375 (33) 333-77-44</a>
+                </p>
+                <p>
+                  Email:
+                  <a
+                    href="mailto:admin@laocar.by"
+                    target="_blank"
+                    rel="noopener"
+                    >admin@laocar.by</a
+                  >
+                </p>
+                <ul
+                  class="contact-cta__social flex items-end gap-[6px] m-0 p-0 list-none [&_a]:w-[58px] [&_a]:h-[58px] [&_a]:rounded-lg [&_a]:bg-violet [&_a]:text-white [&_a]:grid [&_a]:place-items-center [&_a]:transition-transform [&_a]:duration-300 [&_a:hover]:scale-110 [&_svg]:w-[38px] [&_svg]:h-[38px] [&_svg]:fill-current max-[767px]:[&_a]:w-[50px] max-[767px]:[&_a]:h-[50px] max-[767px]:[&_svg]:w-[30px] max-[767px]:[&_svg]:h-[30px]"
+                  aria-label="Связь в мессенджерах"
+                >
+                  <li>
+                    <a href="#" aria-label="Viber">
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 512 512"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M444 49.9C431.3 38.2 379.9.9 265.3.4c0 0-135.1-8.1-200.9 52.3C27.8 89.3 14.9 143 13.5 209.5c-1.4 66.5-3.1 191.1 117 224.9h.1l-.1 51.6s-.8 20.9 13 25.1c16.6 5.2 26.4-10.7 42.3-27.8 8.7-9.4 20.7-23.2 29.8-33.7 82.2 6.9 145.3-8.9 152.5-11.2 16.6-5.4 110.5-17.4 125.7-142 15.8-128.6-7.6-209.8-49.8-246.5zM457.9 287c-12.9 104-89 110.6-103 115.1-6 1.9-61.5 15.7-131.2 11.2 0 0-52 62.7-68.2 79-5.3 5.3-11.1 4.8-11-5.7 0-6.9.4-85.7.4-85.7-.1 0-.1 0 0 0-101.8-28.2-95.8-134.3-94.7-189.8 1.1-55.5 11.6-101 42.6-131.6 55.7-50.5 170.4-43 170.4-43 96.9.4 143.3 29.6 154.1 39.4 35.7 30.6 53.9 103.8 40.6 211.1zm-139-80.8c.4 8.6-12.5 9.2-12.9.6-1.1-22-11.4-32.7-32.6-33.9-8.6-.5-7.8-13.4.7-12.9 27.9 1.5 43.4 17.5 44.8 46.2zm20.3 11.3c1-42.4-25.5-75.6-75.8-79.3-8.5-.6-7.6-13.5.9-12.9 58 4.2 88.9 44.1 87.8 92.5-.1 8.6-13.1 8.2-12.9-.3zm47 13.4c.1 8.6-12.9 8.7-12.9.1-.6-81.5-54.9-125.9-120.8-126.4-8.5-.1-8.5-12.9 0-12.9 73.7.5 133 51.4 133.7 139.2zM374.9 329v.2c-10.8 19-31 40-51.8 33.3l-.2-.3c-21.1-5.9-70.8-31.5-102.2-56.5-16.2-12.8-31-27.9-42.4-42.4-10.3-12.9-20.7-28.2-30.8-46.6-21.3-38.5-26-55.7-26-55.7-6.7-20.8 14.2-41 33.3-51.8h.2c9.2-4.8 18-3.2 23.9 3.9 0 0 12.4 14.8 17.7 22.1 5 6.8 11.7 17.7 15.2 23.8 6.1 10.9 2.3 22-3.7 26.6l-12 9.6c-6.1 4.9-5.3 14-5.3 14s17.8 67.3 84.3 84.3c0 0 9.1.8 14-5.3l9.6-12c4.6-6 15.7-9.8 26.6-3.7 14.7 8.3 33.4 21.2 45.8 32.9 7 5.7 8.6 14.4 3.8 23.6z"
+                        ></path>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://api.whatsapp.com/message/WWLWPOUFFCXTF1?autoload=1&app_absent=0"
+                      aria-label="WhatsApp"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 448 512"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"
+                        ></path>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://t.me/+375333337744" aria-label="Telegram">
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 448 512"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M446.7 98.6l-67.6 318.8c-5.1 22.5-18.4 28.1-37.3 17.5l-103-75.9-49.7 47.8c-5.5 5.5-10.1 10.1-20.7 10.1l7.4-104.9 190.9-172.5c8.3-7.4-1.8-11.5-12.9-4.1L117.8 284 16.2 252.2c-22.1-6.9-22.5-22.1 4.6-32.7L418.2 66.4c18.4-6.9 34.5 4.1 28.5 32.2z"
+                        ></path>
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="contact-ask__right w-1/2 max-[1024px]:w-full">
+              <form
+                class="contact-form c-surface w-full p-5 box-border font-manrope [&_input[type=text]]:w-full [&_input[type=email]]:w-full [&_input[type=tel]]:w-full [&_textarea]:w-full [&_input[type=text]]:bg-transparent [&_input[type=email]]:bg-transparent [&_input[type=tel]]:bg-transparent [&_textarea]:bg-transparent [&_input[type=text]]:border-0 [&_input[type=email]]:border-0 [&_input[type=tel]]:border-0 [&_textarea]:border-0 [&_input[type=text]]:border-b [&_input[type=email]]:border-b [&_input[type=tel]]:border-b [&_textarea]:border-b [&_input[type=text]]:border-[#3f3f3f] [&_input[type=email]]:border-[#3f3f3f] [&_input[type=tel]]:border-[#3f3f3f] [&_textarea]:border-[#3f3f3f] [&_input[type=text]]:py-3 [&_input[type=email]]:py-3 [&_input[type=tel]]:py-3 [&_textarea]:py-3 [&_input[type=text]]:mb-[17px] [&_input[type=email]]:mb-[17px] [&_input[type=tel]]:mb-[17px] [&_textarea]:mb-[17px] [&_input[type=text]]:text-[#f9f9f9] [&_input[type=email]]:text-[#f9f9f9] [&_input[type=tel]]:text-[#f9f9f9] [&_textarea]:text-[#f9f9f9] [&_input[type=text]]:text-base [&_input[type=email]]:text-base [&_input[type=tel]]:text-base [&_textarea]:text-base [&_input[type=text]]:outline-none [&_input[type=email]]:outline-none [&_input[type=tel]]:outline-none [&_textarea]:outline-none [&_textarea]:h-[60px] [&_textarea]:resize-y [&_input::placeholder]:text-[#7a7a7a] [&_textarea::placeholder]:text-[#7a7a7a] [&_input::placeholder]:text-base [&_textarea::placeholder]:text-base [&_button[type=submit]]:w-full [&_button[type=submit]]:bg-[#212121] [&_button[type=submit]]:text-[#f9f9f9] [&_button[type=submit]]:border-0 [&_button[type=submit]]:rounded-lg [&_button[type=submit]]:p-[14px] [&_button[type=submit]]:text-base [&_button[type=submit]]:cursor-pointer [&_button[type=submit]]:transition [&_button[type=submit]]:duration-300 [&_button[type=submit]:hover]:bg-[#1a1a1a] bg-panel rounded-2xl"
+                action="#"
+                method="post"
+              >
+                <input
+                  type="text"
+                  name="your-name"
+                  placeholder="Имя"
+                  required
+                />
+                <input
+                  type="tel"
+                  name="your-phone"
+                  placeholder="Телефон"
+                  required
+                />
+                <input type="email" name="your-email" placeholder="E-mail" />
+                <textarea
+                  name="your-message"
+                  placeholder="Комментарий"
+                ></textarea>
+                <label
+                  class="contact-form__consent flex items-center mb-[17px] gap-[10px] [&_input[type=checkbox]]:w-[18px] [&_input[type=checkbox]]:h-[18px] [&_input[type=checkbox]]:m-0 [&_input[type=checkbox]]:cursor-pointer [&_span]:text-[#f9f9f9] [&_span]:font-manrope [&_span]:text-base [&_span]:font-normal [&_span]:leading-[1.3]"
+                >
+                  <input type="checkbox" name="consent" required />
+                  <span>Я даю согласие на обработку персональных данных</span>
+                </label>
+                <button
+                  class="c-action border-0 rounded-[10px] font-manrope font-medium cursor-pointer"
+                  type="submit"
+                >
+                  Отправить
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contacts mt-[50px]" id="contacts">
+        <div class="container">
+          <div class="contacts__inner flex gap-5 max-[1200px]:flex-col">
+            <div
+              class="contacts__info w-[calc(100%-640px)] bg-panel2 rounded-2xl p-5 max-[1200px]:w-full"
+            >
+              <h2
+                class="contacts__title c-heading m-0 font-super text-[40px] font-medium uppercase text-white leading-[1.2] max-[767px]:text-[26px] max-[767px]:leading-[1.3] [&_span]:text-accent tracking-[0]"
+              >
+                <span class="c-dot text-accent">•</span> Контакты
+              </h2>
+
+              <div class="contacts__columns mt-4 flex flex-col gap-4">
+                <div
+                  class="contacts__box c-surface contacts__box--legal p-[18px] [&_.contacts__label]:text-white [&_.contacts__label]:font-[Arial,Helvetica,sans-serif] [&_.contacts__label]:text-base [&_.contacts__label]:font-normal [&_p]:m-0 [&_p]:mb-2 [&_p]:text-muted [&_p]:font-manrope [&_p]:text-base [&_p]:font-normal [&_p]:leading-[1.35] [&_p:last-child]:mb-0 max-[767px]:[&_p]:text-[20px] bg-panel rounded-2xl"
+                >
+                  <p
+                    class="contacts__label m-0 mb-[10px] text-white font-[Arial,Helvetica,sans-serif] text-base font-normal"
+                  >
+                    Юридическое наименование
+                  </p>
+                  <p>ООО «ПраймАвтоСолюшн»</p>
+                  <p>УНП 193771180</p>
+
+                  <p
+                    class="contacts__label m-0 mb-[10px] text-white font-[Arial,Helvetica,sans-serif] text-base font-normal"
+                  >
+                    Юридический адрес:
+                  </p>
+                  <p>г. Минск, пр-т Газеты Звязда, 16</p>
+
+                  <p
+                    class="contacts__label m-0 mb-[10px] text-white font-[Arial,Helvetica,sans-serif] text-base font-normal"
+                  >
+                    Адрес офиса и для писем:
+                  </p>
+                  <p>г. Минск, ул. Интернациональная, 38, офис 222</p>
+                </div>
+
+                <div
+                  class="contacts__box c-surface contacts__box--social p-[18px] [&_.contacts__label]:text-white [&_.contacts__label]:font-[Arial,Helvetica,sans-serif] [&_.contacts__label]:text-base [&_.contacts__label]:font-normal [&_p]:m-0 [&_p]:mb-2 [&_p]:text-muted [&_p]:font-manrope [&_p]:text-base [&_p]:font-normal [&_p]:leading-[1.35] [&_p:last-child]:mb-0 max-[767px]:[&_p]:text-[20px] bg-panel rounded-2xl"
+                >
+                  <p
+                    class="contacts__label m-0 mb-[10px] text-white font-[Arial,Helvetica,sans-serif] text-base font-normal"
+                  >
+                    Мы в социальных сетях:
+                  </p>
+                  <a
+                    class="contacts__insta mb-0 inline-flex items-center gap-[10px] text-[#f9f9f9] no-underline font-manrope text-[20px] max-[767px]:text-[24px]"
+                    href="https://www.instagram.com/laocar.by/"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <span class="social__icon leading-none">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="36"
+                        height="36"
+                        viewBox="0 0 36 36"
+                        fill="none"
+                      >
+                        <path
+                          d="M19.5429 3C21.2304 3.0045 22.0869 3.0135 22.8264 3.0345L23.1174 3.045C23.4534 3.057 23.7849 3.072 24.1854 3.09C25.7814 3.165 26.8704 3.417 27.8259 3.7875C28.8159 4.1685 29.6499 4.6845 30.4839 5.517C31.2469 6.2666 31.8371 7.17371 32.2134 8.175C32.5839 9.1305 32.8359 10.2195 32.9109 11.817C32.9289 12.216 32.9439 12.5475 32.9559 12.885L32.9649 13.176C32.9874 13.914 32.9964 14.7705 32.9994 16.458L33.0009 17.577V19.542C33.0045 20.6361 32.993 21.7302 32.9664 22.824L32.9574 23.115C32.9454 23.4525 32.9304 23.784 32.9124 24.183C32.8374 25.7805 32.5824 26.868 32.2134 27.825C31.8371 28.8263 31.2469 29.7334 30.4839 30.483C29.7343 31.246 28.8271 31.8363 27.8259 32.2125C26.8704 32.583 25.7814 32.835 24.1854 32.91L23.1174 32.955L22.8264 32.964C22.0869 32.985 21.2304 32.9955 19.5429 32.9985L18.4239 33H16.4604C15.3657 33.0039 14.2711 32.9924 13.1769 32.9655L12.8859 32.9565C12.5298 32.943 12.1738 32.9275 11.8179 32.91C10.2219 32.835 9.13285 32.583 8.17585 32.2125C7.1751 31.8361 6.26852 31.2459 5.51935 30.483C4.75577 29.7336 4.16502 28.8264 3.78835 27.825C3.41785 26.8695 3.16585 25.7805 3.09085 24.183L3.04585 23.115L3.03835 22.824C3.0107 21.7302 2.9982 20.6361 3.00085 19.542V16.458C2.9967 15.3639 3.0077 14.2698 3.03385 13.176L3.04435 12.885C3.05635 12.5475 3.07135 12.216 3.08935 11.817C3.16435 10.2195 3.41635 9.132 3.78685 8.175C4.16439 7.1733 4.75619 6.26615 5.52085 5.517C6.26958 4.75432 7.17563 4.16411 8.17585 3.7875C9.13285 3.417 10.2204 3.165 11.8179 3.09C12.2169 3.072 12.5499 3.057 12.8859 3.045L13.1769 3.036C14.2706 3.00935 15.3647 2.99785 16.4589 3.0015L19.5429 3ZM18.0009 10.5C16.0117 10.5 14.1041 11.2902 12.6976 12.6967C11.291 14.1032 10.5009 16.0109 10.5009 18C10.5009 19.9891 11.291 21.8968 12.6976 23.3033C14.1041 24.7098 16.0117 25.5 18.0009 25.5C19.99 25.5 21.8976 24.7098 23.3042 23.3033C24.7107 21.8968 25.5009 19.9891 25.5009 18C25.5009 16.0109 24.7107 14.1032 23.3042 12.6967C21.8976 11.2902 19.99 10.5 18.0009 10.5ZM18.0009 13.5C18.5918 13.4999 19.177 13.6162 19.723 13.8423C20.269 14.0683 20.7651 14.3997 21.1831 14.8175C21.601 15.2353 21.9325 15.7313 22.1588 16.2772C22.385 16.8232 22.5015 17.4083 22.5016 17.9993C22.5017 18.5902 22.3854 19.1754 22.1593 19.7214C21.9333 20.2674 21.6019 20.7635 21.1841 21.1814C20.7663 21.5994 20.2703 21.9309 19.7244 22.1572C19.1784 22.3834 18.5933 22.4999 18.0024 22.5C16.8089 22.5 15.6643 22.0259 14.8204 21.182C13.9765 20.3381 13.5024 19.1935 13.5024 18C13.5024 16.8065 13.9765 15.6619 14.8204 14.818C15.6643 13.9741 16.8089 13.5 18.0024 13.5M25.8774 8.25C25.3801 8.25 24.9032 8.44754 24.5515 8.79917C24.1999 9.15081 24.0024 9.62772 24.0024 10.125C24.0024 10.6223 24.1999 11.0992 24.5515 11.4508C24.9032 11.8025 25.3801 12 25.8774 12C26.3746 12 26.8515 11.8025 27.2032 11.4508C27.5548 11.0992 27.7524 10.6223 27.7524 10.125C27.7524 9.62772 27.5548 9.15081 27.2032 8.79917C26.8515 8.44754 26.3746 8.25 25.8774 8.25Z"
+                          fill="#EEEEEE"
+                        ></path>
+                      </svg>
+                    </span>
+                    <span>@laocar.by</span>
+                  </a>
+                </div>
+
+                <div
+                  class="contacts__box c-surface contacts__box--contact p-[18px] [&_.contacts__label]:text-white [&_.contacts__label]:font-[Arial,Helvetica,sans-serif] [&_.contacts__label]:text-base [&_.contacts__label]:font-normal [&_p]:m-0 [&_p]:mb-2 [&_p]:text-muted [&_p]:font-manrope [&_p]:text-base [&_p]:font-normal [&_p]:leading-[1.35] [&_p:last-child]:mb-0 max-[767px]:[&_p]:text-[20px] bg-panel rounded-2xl pb-5"
+                >
+                  <div
+                    class="contacts__meta mb-5 [&>p]:font-[Arial,Helvetica,sans-serif] [&>p]:text-[21px] [&>p]:leading-[1.2] [&>p]:mb-[18px] max-[767px]:[&>p]:text-[20px] [&_a]:text-muted [&_a]:no-underline"
+                  >
+                    <p>
+                      Телефоны:
+                      <a href="tel:+375333337744">+375 (33) 333-77-44</a>
+                    </p>
+                    <p>
+                      Email:
+                      <a href="mailto:admin@laocar.by">admin@laocar.by</a>
+                    </p>
+                  </div>
+
+                  <ul
+                    class="contact-cta__social flex items-end gap-[6px] m-0 p-0 list-none [&_a]:w-[58px] [&_a]:h-[58px] [&_a]:rounded-lg [&_a]:bg-violet [&_a]:text-white [&_a]:grid [&_a]:place-items-center [&_a]:transition-transform [&_a]:duration-300 [&_a:hover]:scale-110 [&_svg]:w-[38px] [&_svg]:h-[38px] [&_svg]:fill-current max-[767px]:[&_a]:w-[50px] max-[767px]:[&_a]:h-[50px] max-[767px]:[&_svg]:w-[30px] max-[767px]:[&_svg]:h-[30px]"
+                    aria-label="Связь в мессенджерах"
+                  >
+                    <li>
+                      <a href="#" aria-label="Viber"
+                        ><svg
+                          aria-hidden="true"
+                          viewBox="0 0 512 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M444 49.9C431.3 38.2 379.9.9 265.3.4c0 0-135.1-8.1-200.9 52.3C27.8 89.3 14.9 143 13.5 209.5c-1.4 66.5-3.1 191.1 117 224.9h.1l-.1 51.6s-.8 20.9 13 25.1c16.6 5.2 26.4-10.7 42.3-27.8 8.7-9.4 20.7-23.2 29.8-33.7 82.2 6.9 145.3-8.9 152.5-11.2 16.6-5.4 110.5-17.4 125.7-142 15.8-128.6-7.6-209.8-49.8-246.5zM457.9 287c-12.9 104-89 110.6-103 115.1-6 1.9-61.5 15.7-131.2 11.2 0 0-52 62.7-68.2 79-5.3 5.3-11.1 4.8-11-5.7 0-6.9.4-85.7.4-85.7-.1 0-.1 0 0 0-101.8-28.2-95.8-134.3-94.7-189.8 1.1-55.5 11.6-101 42.6-131.6 55.7-50.5 170.4-43 170.4-43 96.9.4 143.3 29.6 154.1 39.4 35.7 30.6 53.9 103.8 40.6 211.1zm-139-80.8c.4 8.6-12.5 9.2-12.9.6-1.1-22-11.4-32.7-32.6-33.9-8.6-.5-7.8-13.4.7-12.9 27.9 1.5 43.4 17.5 44.8 46.2zm20.3 11.3c1-42.4-25.5-75.6-75.8-79.3-8.5-.6-7.6-13.5.9-12.9 58 4.2 88.9 44.1 87.8 92.5-.1 8.6-13.1 8.2-12.9-.3zm47 13.4c.1 8.6-12.9 8.7-12.9.1-.6-81.5-54.9-125.9-120.8-126.4-8.5-.1-8.5-12.9 0-12.9 73.7.5 133 51.4 133.7 139.2zM374.9 329v.2c-10.8 19-31 40-51.8 33.3l-.2-.3c-21.1-5.9-70.8-31.5-102.2-56.5-16.2-12.8-31-27.9-42.4-42.4-10.3-12.9-20.7-28.2-30.8-46.6-21.3-38.5-26-55.7-26-55.7-6.7-20.8 14.2-41 33.3-51.8h.2c9.2-4.8 18-3.2 23.9 3.9 0 0 12.4 14.8 17.7 22.1 5 6.8 11.7 17.7 15.2 23.8 6.1 10.9 2.3 22-3.7 26.6l-12 9.6c-6.1 4.9-5.3 14-5.3 14s17.8 67.3 84.3 84.3c0 0 9.1.8 14-5.3l9.6-12c4.6-6 15.7-9.8 26.6-3.7 14.7 8.3 33.4 21.2 45.8 32.9 7 5.7 8.6 14.4 3.8 23.6z"
+                          ></path></svg
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="https://api.whatsapp.com/message/WWLWPOUFFCXTF1?autoload=1&app_absent=0"
+                        aria-label="WhatsApp"
+                        ><svg
+                          aria-hidden="true"
+                          viewBox="0 0 448 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"
+                          ></path></svg
+                      ></a>
+                    </li>
+                    <li>
+                      <a href="https://t.me/+375333337744" aria-label="Telegram"
+                        ><svg
+                          aria-hidden="true"
+                          viewBox="0 0 448 512"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M446.7 98.6l-67.6 318.8c-5.1 22.5-18.4 28.1-37.3 17.5l-103-75.9-49.7 47.8c-5.5 5.5-10.1 10.1-20.7 10.1l7.4-104.9 190.9-172.5c8.3-7.4-1.8-11.5-12.9-4.1L117.8 284 16.2 252.2c-22.1-6.9-22.5-22.1 4.6-32.7L418.2 66.4c18.4-6.9 34.5 4.1 28.5 32.2z"
+                          ></path></svg
+                      ></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="contacts__map w-[620px] min-h-full rounded-2xl overflow-hidden max-[1200px]:w-full max-[1200px]:min-h-[420px] max-[767px]:min-h-[320px] [&_iframe]:block [&_iframe]:border-0 [&_iframe]:w-full [&_iframe]:min-h-full [&_iframe]:h-full"
+            >
+              <iframe
+                loading="lazy"
+                src="https://maps.google.com/maps?q=53.902303933594254,27.549940416253836&amp;t=m&amp;z=12&amp;output=embed&amp;iwloc=near"
+                title="г. Минск, ул. Интернациональная, 38, офис 222"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer
+        class="site-footer mt-[50px] max-[767px]:mt-10 bg-[#1b1b1b] border-t border-[#2b2b2b] pt-7 pb-5"
+      >
+        <div class="container">
+          <div
+            class="site-footer__top flex justify-between items-start gap-10 max-[1024px]:flex-col max-[1024px]:gap-[18px]"
+          >
+            <div
+              class="site-footer__brand flex items-center gap-6 max-[1024px]:gap-4 max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[10px]"
+            >
+              <a
+                class="site-footer__logo [&>img]:w-[154px] [&>img]:h-auto [&>img]:block"
+                href="/"
+              >
+                <img
+                  src="/img/laotreyd-logo.webp"
+                  alt="Wagen logo"
+                  width="156"
+                  height="64"
+                />
+              </a>
+              <span
+                class="site-footer__partner inline-flex flex-col items-center gap-1"
+              >
+                <span
+                  class="site-footer__partner-title text-[14px] text-muted leading-[1.1]"
+                  >Официальный представитель</span
+                >
+                <img
+                  class="site-footer__partner-mark w-[100px] h-auto block max-[767px]:w-[170px]"
+                  src="/img/laocar.webp"
+                  alt="Exleasingcar.com"
+                />
+              </span>
+            </div>
+
+            <div
+              class="site-footer__menus grid [grid-template-columns:repeat(2,auto)] gap-[56px] max-[767px]:grid-cols-1 max-[767px]:gap-[14px]"
+            >
+              <nav
+                class="site-footer__menu flex flex-col gap-1 [&_a]:text-[#f9f9f9] [&_a]:no-underline [&_a]:font-manrope [&_a]:text-[19px] [&_a]:font-normal [&_a]:leading-[1.55] max-[767px]:[&_a]:text-[17px] max-[767px]:[&_a]:leading-[1.45]"
+              >
+                <a href="#services">Услуги</a>
+                <a href="#price">Стоимость</a>
+                <a href="#cars">Пригнанные автомобили</a>
+                <a href="#calculator">Калькулятор</a>
+              </nav>
+              <nav
+                class="site-footer__menu flex flex-col gap-1 [&_a]:text-[#f9f9f9] [&_a]:no-underline [&_a]:font-manrope [&_a]:text-[19px] [&_a]:font-normal [&_a]:leading-[1.55] max-[767px]:[&_a]:text-[17px] max-[767px]:[&_a]:leading-[1.45]"
+              >
+                <a href="#about">О компании</a>
+                <a href="#faq">Вопрос/Ответ</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#contacts">Контакты</a>
+              </nav>
+            </div>
+          </div>
+
+          <div
+            class="site-footer__bottom mt-[18px] pt-[14px] border-t border-[#2f2f2f] flex items-center justify-between gap-[15px] flex-wrap [&>p]:m-0 [&>p]:text-muted [&>p]:font-manrope [&>p]:text-[15px] [&>p]:font-normal [&>a]:m-0 [&>a]:text-muted [&>a]:no-underline [&>a]:font-manrope [&>a]:text-[15px] [&>a]:font-normal"
+          >
+            <p>© ООО «ПраймАвтоСолюшн», 2025. Все права защищены</p>
+            <a
+              href="https://laocar.by/politika-konfidencialnosti/"
+              target="_blank"
+              rel="noopener"
+              >Политика конфиденциальности</a
+            >
+            <a href="https://bmv.by/" target="_blank" rel="noopener"
+              >Разработка сайта: BMV.by</a
+            >
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <div
+      data-lead-modal
+      class="lead-modal fixed inset-0 z-[1999999999] bg-black/65"
+      id="lead-modal"
+      hidden
+    >
+      <div
+        class="lead-modal__dialog w-[min(640px,calc(100%-32px))] mt-[100px] mx-auto relative max-[767px]:w-[calc(100%-16px)] max-[767px]:mt-[84px]"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="lead-modal-title"
+      >
+        <button
+          data-lead-modal-close
+          class="lead-modal__close absolute -top-[34px] right-0 border-0 bg-transparent text-white text-[28px] cursor-pointer"
+          type="button"
+          aria-label="Закрыть"
+        >
+          x
+        </button>
+        <div
+          class="lead-modal__body bg-panel p-5 text-center rounded-xl font-manrope text-white [&_h2]:text-[26px] [&_h2]:font-semibold [&_h2]:m-0 [&_h2]:mb-[10px] [&_h2]:text-white"
+        >
+          <h2 id="lead-modal-title">Заявка на подбор авто</h2>
+          <form
+            class="lead-form w-full max-w-full bg-panel rounded-2xl box-border font-manrope [&_input[type=text]]:w-full [&_input[type=email]]:w-full [&_input[type=tel]]:w-full [&_textarea]:w-full [&_input[type=text]]:bg-transparent [&_input[type=email]]:bg-transparent [&_input[type=tel]]:bg-transparent [&_textarea]:bg-transparent [&_input[type=text]]:border-0 [&_input[type=email]]:border-0 [&_input[type=tel]]:border-0 [&_textarea]:border-0 [&_input[type=text]]:border-b [&_input[type=email]]:border-b [&_input[type=tel]]:border-b [&_textarea]:border-b [&_input[type=text]]:border-[#3f3f3f] [&_input[type=email]]:border-[#3f3f3f] [&_input[type=tel]]:border-[#3f3f3f] [&_textarea]:border-[#3f3f3f] [&_input[type=text]]:py-3 [&_input[type=email]]:py-3 [&_input[type=tel]]:py-3 [&_textarea]:py-3 [&_input[type=text]]:mb-[17px] [&_input[type=email]]:mb-[17px] [&_input[type=tel]]:mb-[17px] [&_textarea]:mb-[17px] [&_input[type=text]]:text-[#f9f9f9] [&_input[type=email]]:text-[#f9f9f9] [&_input[type=tel]]:text-[#f9f9f9] [&_textarea]:text-[#f9f9f9] [&_input[type=text]]:text-base [&_input[type=email]]:text-base [&_input[type=tel]]:text-base [&_textarea]:text-base [&_input[type=text]]:outline-none [&_input[type=email]]:outline-none [&_input[type=tel]]:outline-none [&_textarea]:outline-none [&_textarea]:h-[60px] [&_textarea]:resize-y [&_input::placeholder]:text-[#7a7a7a] [&_textarea::placeholder]:text-[#7a7a7a] [&_input::placeholder]:text-base [&_textarea::placeholder]:text-base [&_button[type=submit]]:w-full [&_button[type=submit]]:bg-[#212121] [&_button[type=submit]]:text-[#f9f9f9] [&_button[type=submit]]:border-0 [&_button[type=submit]]:rounded-lg [&_button[type=submit]]:p-[14px] [&_button[type=submit]]:text-base [&_button[type=submit]]:cursor-pointer [&_button[type=submit]]:transition [&_button[type=submit]]:duration-300 [&_button[type=submit]:hover]:bg-[#1a1a1a]"
+            action="#"
+            method="post"
+          >
+            <input type="text" name="your-name" placeholder="Имя" required />
+            <input
+              type="tel"
+              name="your-phone"
+              placeholder="Телефон"
+              required
+            />
+            <input type="email" name="your-email" placeholder="E-mail" />
+            <textarea name="your-message" placeholder="Комментарий"></textarea>
+            <label
+              class="lead-form__consent flex items-center my-[13px] gap-[10px] text-left [&_input[type=checkbox]]:w-[18px] [&_input[type=checkbox]]:h-[18px] [&_input[type=checkbox]]:m-0 [&_input[type=checkbox]]:cursor-pointer [&_span]:text-[#f9f9f9] [&_span]:font-manrope [&_span]:text-base [&_span]:font-normal"
+            >
+              <input type="checkbox" name="consent" required />
+              <span>Я даю согласие на обработку персональных данных</span>
+            </label>
+            <button
+              class="c-action border-0 rounded-[10px] font-manrope font-medium cursor-pointer"
+              type="submit"
+            >
+              Отправить
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="/js/swiper.js"></script>
+    <script src="/js/app.js"></script>
+  </body>
+</html>

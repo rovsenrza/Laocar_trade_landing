@@ -1,0 +1,118 @@
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../font/xn7gyhe41ni1adirggoxsvfedn62zw-4bebc6c034.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../font/xn7gyhe41ni1adirggoxsvfedn62zw-4bebc6c034.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: "TT Supermolot Neue";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../font/tt-supermolot-neue-trial-regular-1ccd8dc5e3.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "TT Supermolot Neue";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../font/9978tt-supermolot-neue-1ff9e1bf02.woff") format("woff");
+}
+
+@font-face {
+  font-family: "TT Supermolot Neue";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../font/tt-supermolot-neue-trial-bold-2eada541f0.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "TT Supermolot Neue";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../font/tt-supermolot-neue-trial-bold-2eada541f0.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "TT Supermolot Neue";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../font/tt-supermolot-neue-trial-bold-2eada541f0.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "TT Supermolot Neue";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("../font/tt-supermolot-neue-trial-bold-2eada541f0.ttf")
+    format("truetype");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 12px;
+  padding-left: 12px;
+}
+
+@media (min-width: 576px) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 992px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+}
